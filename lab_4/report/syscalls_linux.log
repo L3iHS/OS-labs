@@ -1,0 +1,34 @@
+Выборка из реального strace -f
+Полная трасса сохранена вне репозитория
+
+51269 execve("/tmp/os-labs-lab4-20261105/src/build/parent", ["/tmp/os-labs-lab4-20261105/src/b"..., "/tmp/os-labs-lab4-20261105/src/b"...], 0xfffff02977d0 /* 20 vars */) = 0
+51269 openat(AT_FDCWD, "/tmp/os-lab4-UzsGXO", O_RDWR|O_CREAT|O_EXCL, 0600) = 3
+51269 unlinkat(AT_FDCWD, "/tmp/os-lab4-UzsGXO", 0) = 0
+51269 ftruncate(3, 16)                  = 0
+51269 mmap(NULL, 16, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffff8eebe000
+51269 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0xffff8eebff50) = 51270
+51270 execve("/tmp/os-labs-lab4-20261105/src/build/child", ["/tmp/os-labs-lab4-20261105/src/b"..., "3", "51269", "/tmp/os-labs-lab4-20261105/resul"...], 0xfffffe4a95d0 /* 20 vars */ <unfinished ...>
+51269 pselect6(0, NULL, NULL, NULL, NULL, {sigmask=[], sigsetsize=8} <unfinished ...>
+51270 mmap(NULL, 16, PROT_READ|PROT_WRITE, MAP_SHARED, 3, 0) = 0xffffbb39f000
+51270 msync(0xffffbb39f000, 16, MS_SYNC) = 0
+51270 kill(51269, SIGUSR1)              = 0
+51270 pselect6(0, NULL, NULL, NULL, {tv_sec=1, tv_nsec=0}, {sigmask=[], sigsetsize=8} <unfinished ...>
+51269 msync(0xffff8eebe000, 16, MS_SYNC) = 0
+51269 kill(51270, SIGUSR1)              = 0
+51269 pselect6(0, NULL, NULL, NULL, NULL, {sigmask=[], sigsetsize=8} <unfinished ...>
+51270 msync(0xffffbb39f000, 16, MS_SYNC) = 0
+51270 kill(51269, SIGUSR1)              = 0
+51270 pselect6(0, NULL, NULL, NULL, {tv_sec=1, tv_nsec=0}, {sigmask=[], sigsetsize=8} <unfinished ...>
+51269 msync(0xffff8eebe000, 16, MS_SYNC) = 0
+51269 kill(51270, SIGUSR1)              = 0
+51269 pselect6(0, NULL, NULL, NULL, NULL, {sigmask=[], sigsetsize=8} <unfinished ...>
+51270 msync(0xffffbb39f000, 16, MS_SYNC) = 0
+51270 kill(51269, SIGUSR1 <unfinished ...>
+51270 pselect6(0, NULL, NULL, NULL, {tv_sec=1, tv_nsec=0}, {sigmask=[], sigsetsize=8} <unfinished ...>
+51269 msync(0xffff8eebe000, 16, MS_SYNC) = 0
+51269 kill(51270, SIGUSR1)              = 0
+51269 pselect6(0, NULL, NULL, NULL, NULL, {sigmask=[], sigsetsize=8} <unfinished ...>
+51270 msync(0xffffbb39f000, 16, MS_SYNC) = 0
+51270 kill(51269, SIGUSR1)              = 0
+51269 wait4(51270,  <unfinished ...>
+51269 munmap(0xffff8eebe000, 16)        = 0
