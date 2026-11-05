@@ -1,0 +1,934 @@
+50495 08:17:33.175071 execve("/usr/bin/sh", ["sh", "-c", "printf \"nano PID=%s\\n\" \"$$\"; exe"..., "sh", "/tmp/os-labs-lab1-20261105/src/b"...], 0xffffef9f3f00 /* 25 vars */) = 0 <0.000239>
+50495 08:17:33.175520 brk(NULL)         = 0xaaaae4c15000 <0.000088>
+50495 08:17:33.175698 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff96c03000 <0.000060>
+50495 08:17:33.175844 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000068>
+50495 08:17:33.176077 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000056>
+50495 08:17:33.176214 newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=60864, ...}, AT_EMPTY_PATH) = 0 <0.000058>
+50495 08:17:33.180612 mmap(NULL, 60864, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffff96bbf000 <0.000057>
+50495 08:17:33.180740 close(3</etc/ld.so.cache>) = 0 <0.000057>
+50495 08:17:33.180875 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000056>
+50495 08:17:33.181006 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360u\2\0\0\0\0\0"..., 832) = 832 <0.000062>
+50495 08:17:33.181145 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1661968, ...}, AT_EMPTY_PATH) = 0 <0.000054>
+50495 08:17:33.181270 mmap(NULL, 1830504, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffff96a00000 <0.000054>
+50495 08:17:33.181386 mmap(0xffff96a00000, 1764968, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffff96a00000 <0.000057>
+50495 08:17:33.181520 munmap(0xffff96baf000, 65128) = 0 <0.000056>
+50495 08:17:33.181638 mprotect(0xffff96b8e000, 61440, PROT_NONE) = 0 <0.000060>
+50495 08:17:33.181768 mmap(0xffff96b9d000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18d000) = 0xffff96b9d000 <0.000071>
+50495 08:17:33.181910 mmap(0xffff96ba3000, 48744, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffff96ba3000 <0.000061>
+50495 08:17:33.182033 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000065>
+50495 08:17:33.182157 set_tid_address(0xffff96c03f50) = 50495 <0.000069>
+50495 08:17:33.182279 set_robust_list(0xffff96c03f60, 24) = 0 <0.000060>
+50495 08:17:33.182402 rseq(0xffff96c04620, 0x20, 0, 0xd428bc00) = 0 <0.000063>
+50495 08:17:33.182550 mprotect(0xffff96b9d000, 16384, PROT_READ) = 0 <0.000060>
+50495 08:17:33.182683 mprotect(0xaaaad17eb000, 8192, PROT_READ) = 0 <0.000054>
+50495 08:17:33.182817 mprotect(0xffff96c08000, 8192, PROT_READ) = 0 <0.000058>
+50495 08:17:33.182936 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000066>
+50495 08:17:33.183064 munmap(0xffff96bbf000, 60864) = 0 <0.000054>
+50495 08:17:33.183174 getuid()          = 1000 <0.000061>
+50495 08:17:33.183287 getgid()          = 1000 <0.000049>
+50495 08:17:33.183413 getpid()          = 50495 <0.000052>
+50495 08:17:33.183574 rt_sigaction(SIGCHLD, {sa_handler=0xaaaad17d26e4, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000057>
+50495 08:17:33.183694 geteuid()         = 1000 <0.000048>
+50495 08:17:33.183798 getrandom("\x4b\x63\x3e\x52\x5a\xae\x75\x7d", 8, GRND_NONBLOCK) = 8 <0.000052>
+50495 08:17:33.183917 brk(NULL)         = 0xaaaae4c15000 <0.000076>
+50495 08:17:33.184063 brk(0xaaaae4c36000) = 0xaaaae4c36000 <0.000049>
+50495 08:17:33.184172 getppid()         = 50492 <0.000047>
+50495 08:17:33.184281 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0 <0.000049>
+50495 08:17:33.184392 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, ".", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0 <0.000048>
+50495 08:17:33.184502 geteuid()         = 1000 <0.000047>
+50495 08:17:33.184604 getegid()         = 1000 <0.000047>
+50495 08:17:33.184704 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000047>
+50495 08:17:33.184812 rt_sigaction(SIGINT, {sa_handler=0xaaaad17d26e4, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000047>
+50495 08:17:33.184917 rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000048>
+50495 08:17:33.185025 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000048>
+50495 08:17:33.185128 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000047>
+50495 08:17:33.185231 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000047>
+50495 08:17:33.185342 write(1</dev/pts/1<char 136:1>>, "nano PID=50495\n", 15) = 15 <0.000094>
+50495 08:17:33.185575 execve("/usr/local/sbin/nano", ["nano", "/tmp/os-labs-lab1-20261105/src/b"...], 0xaaaae4c15930 /* 25 vars */) = -1 ENOENT (No such file or directory) <0.000069>
+50495 08:17:33.185732 execve("/usr/local/bin/nano", ["nano", "/tmp/os-labs-lab1-20261105/src/b"...], 0xaaaae4c15930 /* 25 vars */) = -1 ENOENT (No such file or directory) <0.000106>
+50495 08:17:33.185936 execve("/usr/sbin/nano", ["nano", "/tmp/os-labs-lab1-20261105/src/b"...], 0xaaaae4c15930 /* 25 vars */) = -1 ENOENT (No such file or directory) <0.000086>
+50495 08:17:33.186112 execve("/usr/bin/nano", ["nano", "/tmp/os-labs-lab1-20261105/src/b"...], 0xaaaae4c15930 /* 25 vars */) = 0 <0.000175>
+50495 08:17:33.186377 brk(NULL)         = 0xaaab0d623000 <0.000083>
+50495 08:17:33.186562 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffbb455000 <0.000081>
+50495 08:17:33.186735 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000072>
+50495 08:17:33.186904 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000106>
+50495 08:17:33.187115 newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=60864, ...}, AT_EMPTY_PATH) = 0 <0.000089>
+50495 08:17:33.187299 mmap(NULL, 60864, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xffffbb411000 <0.000081>
+50495 08:17:33.187462 close(3</etc/ld.so.cache>) = 0 <0.000262>
+50495 08:17:33.187795 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/aarch64-linux-gnu/libncursesw.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libncursesw.so.6.3> <0.000052>
+50495 08:17:33.187914 read(3</usr/lib/aarch64-linux-gnu/libncursesw.so.6.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832 <0.000046>
+50495 08:17:33.188020 newfstatat(3</usr/lib/aarch64-linux-gnu/libncursesw.so.6.3>, "", {st_mode=S_IFREG|0644, st_size=223088, ...}, AT_EMPTY_PATH) = 0 <0.000049>
+50495 08:17:33.188130 mmap(NULL, 352656, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffbb3ba000 <0.000049>
+50495 08:17:33.188234 mmap(0xffffbb3c0000, 287120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libncursesw.so.6.3>, 0) = 0xffffbb3c0000 <0.000050>
+50495 08:17:33.188341 munmap(0xffffbb3ba000, 24576) = 0 <0.000049>
+50495 08:17:33.188444 munmap(0xffffbb407000, 37264) = 0 <0.000048>
+50495 08:17:33.188547 mprotect(0xffffbb3f6000, 61440, PROT_NONE) = 0 <0.000049>
+50495 08:17:33.188650 mmap(0xffffbb405000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libncursesw.so.6.3>, 0x35000) = 0xffffbb405000 <0.000048>
+50495 08:17:33.188762 close(3</usr/lib/aarch64-linux-gnu/libncursesw.so.6.3>) = 0 <0.000048>
+50495 08:17:33.188868 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/aarch64-linux-gnu/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libtinfo.so.6.3> <0.000049>
+50495 08:17:33.188979 read(3</usr/lib/aarch64-linux-gnu/libtinfo.so.6.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832 <0.000048>
+50495 08:17:33.189086 newfstatat(3</usr/lib/aarch64-linux-gnu/libtinfo.so.6.3>, "", {st_mode=S_IFREG|0644, st_size=195784, ...}, AT_EMPTY_PATH) = 0 <0.000047>
+50495 08:17:33.189196 mmap(NULL, 325800, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffbb370000 <0.000048>
+50495 08:17:33.189297 mmap(0xffffbb370000, 260264, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libtinfo.so.6.3>, 0) = 0xffffbb370000 <0.000050>
+50495 08:17:33.189403 munmap(0xffffbb3b0000, 63656) = 0 <0.000048>
+50495 08:17:33.189512 mprotect(0xffffbb39c000, 61440, PROT_NONE) = 0 <0.000059>
+50495 08:17:33.189633 mmap(0xffffbb3ab000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libtinfo.so.6.3>, 0x2b000) = 0xffffbb3ab000 <0.000055>
+50495 08:17:33.189758 close(3</usr/lib/aarch64-linux-gnu/libtinfo.so.6.3>) = 0 <0.000045>
+50495 08:17:33.189857 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000082>
+50495 08:17:33.190006 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360u\2\0\0\0\0\0"..., 832) = 832 <0.000047>
+50495 08:17:33.190106 newfstatat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1661968, ...}, AT_EMPTY_PATH) = 0 <0.000047>
+50495 08:17:33.190206 mmap(NULL, 1830504, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffbb1b1000 <0.000066>
+50495 08:17:33.190328 mmap(0xffffbb1c0000, 1764968, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xffffbb1c0000 <0.000056>
+50495 08:17:33.190437 munmap(0xffffbb1b1000, 61440) = 0 <0.000047>
+50495 08:17:33.190543 munmap(0xffffbb36f000, 3688) = 0 <0.000042>
+50495 08:17:33.190641 mprotect(0xffffbb34e000, 61440, PROT_NONE) = 0 <0.000054>
+50495 08:17:33.190752 mmap(0xffffbb35d000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x18d000) = 0xffffbb35d000 <0.000052>
+50495 08:17:33.190878 mmap(0xffffbb363000, 48744, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xffffbb363000 <0.000043>
+50495 08:17:33.190991 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000054>
+50495 08:17:33.191112 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xffffbb453000 <0.000051>
+50495 08:17:33.191218 set_tid_address(0xffffbb4534f0) = 50495 <0.000048>
+50495 08:17:33.191322 set_robust_list(0xffffbb453500, 24) = 0 <0.000051>
+50495 08:17:33.191425 rseq(0xffffbb453bc0, 0x20, 0, 0xd428bc00) = 0 <0.000043>
+50495 08:17:33.191574 mprotect(0xffffbb35d000, 16384, PROT_READ) = 0 <0.000050>
+50495 08:17:33.191696 mprotect(0xffffbb3ab000, 16384, PROT_READ) = 0 <0.000050>
+50495 08:17:33.191818 mprotect(0xffffbb405000, 4096, PROT_READ) = 0 <0.000048>
+50495 08:17:33.191938 mprotect(0xaaaacfa01000, 4096, PROT_READ) = 0 <0.000080>
+50495 08:17:33.192083 mprotect(0xffffbb45a000, 8192, PROT_READ) = 0 <0.000052>
+50495 08:17:33.192197 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000047>
+50495 08:17:33.192305 munmap(0xffffbb411000, 60864) = 0 <0.000054>
+50495 08:17:33.192422 ioctl(1</dev/pts/1<char 136:1>>, VBG_IOCTL_VMMDEV_REQUEST_BIG or VT_GETSTATE, 0xffffeb0d7188) = -1 ENOTTY (Inappropriate ioctl for device) <0.000052>
+50495 08:17:33.192567 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000048>
+50495 08:17:33.192693 fcntl(0</dev/pts/1<char 136:1>>, F_GETFL) = 0x402 (flags O_RDWR|O_APPEND) <0.000049>
+50495 08:17:33.192802 fcntl(0</dev/pts/1<char 136:1>>, F_SETFL, O_RDWR|O_APPEND) = 0 <0.000048>
+50495 08:17:33.192912 getrandom("\xac\xa8\x75\x93\xc6\x98\xde\xec", 8, GRND_NONBLOCK) = 8 <0.000047>
+50495 08:17:33.193016 brk(NULL)         = 0xaaab0d623000 <0.000047>
+50495 08:17:33.193118 brk(0xaaab0d644000) = 0xaaab0d644000 <0.000048>
+50495 08:17:33.193223 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000049>
+50495 08:17:33.193334 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3</etc/locale.alias> <0.000049>
+50495 08:17:33.193451 newfstatat(3</etc/locale.alias>, "", {st_mode=S_IFREG|0644, st_size=2996, ...}, AT_EMPTY_PATH) = 0 <0.000071>
+50495 08:17:33.193578 read(3</etc/locale.alias>, "# Locale name alias data base.\n#"..., 4096) = 2996 <0.000050>
+50495 08:17:33.193696 read(3</etc/locale.alias>, "", 4096) = 0 <0.000045>
+50495 08:17:33.193793 close(3</etc/locale.alias>) = 0 <0.000043>
+50495 08:17:33.193889 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000054>
+50495 08:17:33.193995 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION> <0.000052>
+50495 08:17:33.194103 newfstatat(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, "", {st_mode=S_IFREG|0644, st_size=258, ...}, AT_EMPTY_PATH) = 0 <0.000044>
+50495 08:17:33.194204 mmap(NULL, 258, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>, 0) = 0xffffbb452000 <0.000053>
+50495 08:17:33.194310 close(3</usr/lib/locale/C.utf8/LC_IDENTIFICATION>) = 0 <0.000051>
+50495 08:17:33.194417 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache", O_RDONLY) = 3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache> <0.000051>
+50495 08:17:33.194523 newfstatat(3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>, "", {st_mode=S_IFREG|0644, st_size=27004, ...}, AT_EMPTY_PATH) = 0 <0.000057>
+50495 08:17:33.194635 mmap(NULL, 27004, PROT_READ, MAP_SHARED, 3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>, 0) = 0xffffbb44b000 <0.000045>
+50495 08:17:33.194738 close(3</usr/lib/aarch64-linux-gnu/gconv/gconv-modules.cache>) = 0 <0.000051>
+50495 08:17:33.194846 futex(0xffffbb36289c, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000046>
+50495 08:17:33.194959 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000049>
+50495 08:17:33.195082 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MEASUREMENT> <0.000051>
+50495 08:17:33.195190 newfstatat(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0 <0.000044>
+50495 08:17:33.195292 mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MEASUREMENT>, 0) = 0xffffbb41f000 <0.000045>
+50495 08:17:33.195401 close(3</usr/lib/locale/C.utf8/LC_MEASUREMENT>) = 0 <0.000048>
+50495 08:17:33.195561 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000052>
+50495 08:17:33.195676 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TELEPHONE> <0.000051>
+50495 08:17:33.195790 newfstatat(3</usr/lib/locale/C.utf8/LC_TELEPHONE>, "", {st_mode=S_IFREG|0644, st_size=47, ...}, AT_EMPTY_PATH) = 0 <0.000049>
+50495 08:17:33.195899 mmap(NULL, 47, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TELEPHONE>, 0) = 0xffffbb41e000 <0.000045>
+50495 08:17:33.196002 close(3</usr/lib/locale/C.utf8/LC_TELEPHONE>) = 0 <0.000048>
+50495 08:17:33.196108 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000049>
+50495 08:17:33.196215 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_ADDRESS> <0.000051>
+50495 08:17:33.196372 newfstatat(3</usr/lib/locale/C.utf8/LC_ADDRESS>, "", {st_mode=S_IFREG|0644, st_size=127, ...}, AT_EMPTY_PATH) = 0 <0.000050>
+50495 08:17:33.196487 mmap(NULL, 127, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_ADDRESS>, 0) = 0xffffbb41d000 <0.000049>
+50495 08:17:33.196594 close(3</usr/lib/locale/C.utf8/LC_ADDRESS>) = 0 <0.000048>
+50495 08:17:33.196704 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000050>
+50495 08:17:33.196812 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NAME> <0.000049>
+50495 08:17:33.196922 newfstatat(3</usr/lib/locale/C.utf8/LC_NAME>, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0 <0.000048>
+50495 08:17:33.197029 mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NAME>, 0) = 0xffffbb41c000 <0.000049>
+50495 08:17:33.197135 close(3</usr/lib/locale/C.utf8/LC_NAME>) = 0 <0.000047>
+50495 08:17:33.197240 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000048>
+50495 08:17:33.197346 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_PAPER> <0.000050>
+50495 08:17:33.197456 newfstatat(3</usr/lib/locale/C.utf8/LC_PAPER>, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0 <0.000055>
+50495 08:17:33.197572 mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_PAPER>, 0) = 0xffffbb41b000 <0.000045>
+50495 08:17:33.197676 close(3</usr/lib/locale/C.utf8/LC_PAPER>) = 0 <0.000056>
+50495 08:17:33.197788 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000044>
+50495 08:17:33.197886 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES> <0.000053>
+50495 08:17:33.197985 newfstatat(3</usr/lib/locale/C.utf8/LC_MESSAGES>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0 <0.000041>
+50495 08:17:33.198070 close(3</usr/lib/locale/C.utf8/LC_MESSAGES>) = 0 <0.000042>
+50495 08:17:33.198162 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES> <0.000038>
+50495 08:17:33.198245 newfstatat(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, "", {st_mode=S_IFREG|0644, st_size=48, ...}, AT_EMPTY_PATH) = 0 <0.000037>
+50495 08:17:33.198340 mmap(NULL, 48, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, 0) = 0xffffbb41a000 <0.000045>
+50495 08:17:33.198427 close(3</usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES>) = 0 <0.000045>
+50495 08:17:33.198519 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000050>
+50495 08:17:33.198631 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_MONETARY> <0.000047>
+50495 08:17:33.198722 newfstatat(3</usr/lib/locale/C.utf8/LC_MONETARY>, "", {st_mode=S_IFREG|0644, st_size=270, ...}, AT_EMPTY_PATH) = 0 <0.000042>
+50495 08:17:33.198838 mmap(NULL, 270, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_MONETARY>, 0) = 0xffffbb419000 <0.000039>
+50495 08:17:33.198921 close(3</usr/lib/locale/C.utf8/LC_MONETARY>) = 0 <0.000042>
+50495 08:17:33.199011 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000048>
+50495 08:17:33.199113 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_COLLATE> <0.000041>
+50495 08:17:33.199206 newfstatat(3</usr/lib/locale/C.utf8/LC_COLLATE>, "", {st_mode=S_IFREG|0644, st_size=1406, ...}, AT_EMPTY_PATH) = 0 <0.000046>
+50495 08:17:33.199301 mmap(NULL, 1406, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_COLLATE>, 0) = 0xffffbb418000 <0.000048>
+50495 08:17:33.199398 close(3</usr/lib/locale/C.utf8/LC_COLLATE>) = 0 <0.000048>
+50495 08:17:33.199521 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000049>
+50495 08:17:33.199623 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_TIME> <0.000048>
+50495 08:17:33.199727 newfstatat(3</usr/lib/locale/C.utf8/LC_TIME>, "", {st_mode=S_IFREG|0644, st_size=3360, ...}, AT_EMPTY_PATH) = 0 <0.000045>
+50495 08:17:33.199827 mmap(NULL, 3360, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_TIME>, 0) = 0xffffbb417000 <0.000045>
+50495 08:17:33.199925 close(3</usr/lib/locale/C.utf8/LC_TIME>) = 0 <0.000106>
+50495 08:17:33.200094 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000047>
+50495 08:17:33.200197 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_NUMERIC> <0.000045>
+50495 08:17:33.200299 newfstatat(3</usr/lib/locale/C.utf8/LC_NUMERIC>, "", {st_mode=S_IFREG|0644, st_size=50, ...}, AT_EMPTY_PATH) = 0 <0.000045>
+50495 08:17:33.200400 mmap(NULL, 50, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_NUMERIC>, 0) = 0xffffbb416000 <0.000045>
+50495 08:17:33.200497 close(3</usr/lib/locale/C.utf8/LC_NUMERIC>) = 0 <0.000044>
+50495 08:17:33.200595 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000045>
+50495 08:17:33.200693 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/lib/locale/C.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/C.utf8/LC_CTYPE> <0.000045>
+50495 08:17:33.200793 newfstatat(3</usr/lib/locale/C.utf8/LC_CTYPE>, "", {st_mode=S_IFREG|0644, st_size=353616, ...}, AT_EMPTY_PATH) = 0 <0.000044>
+50495 08:17:33.200892 mmap(NULL, 353616, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/C.utf8/LC_CTYPE>, 0) = 0xffffbb169000 <0.000045>
+50495 08:17:33.200988 close(3</usr/lib/locale/C.utf8/LC_CTYPE>) = 0 <0.000044>
+50495 08:17:33.201174 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000045>
+50495 08:17:33.201280 getuid()          = 1000 <0.000044>
+50495 08:17:33.201374 geteuid()         = 1000 <0.000044>
+50495 08:17:33.201472 getgid()          = 1000 <0.000046>
+50495 08:17:33.201571 getegid()         = 1000 <0.000048>
+50495 08:17:33.201670 getuid()          = 1000 <0.000041>
+50495 08:17:33.201756 geteuid()         = 1000 <0.000051>
+50495 08:17:33.201858 getgid()          = 1000 <0.000051>
+50495 08:17:33.201953 getegid()         = 1000 <0.000044>
+50495 08:17:33.202051 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/home/ubuntu/.terminfo", 0xaaab0d627b90, 0) = -1 ENOENT (No such file or directory) <0.000055>
+50495 08:17:33.202174 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/terminfo", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0 <0.000062>
+50495 08:17:33.202287 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/terminfo", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0 <0.000046>
+50495 08:17:33.202387 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/terminfo", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0 <0.000044>
+50495 08:17:33.202495 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/terminfo/x/xterm", R_OK) = -1 ENOENT (No such file or directory) <0.000071>
+50495 08:17:33.202621 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/terminfo/x/xterm", R_OK) = 0 <0.000506>
+50495 08:17:33.203189 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/lib/terminfo/x/xterm", O_RDONLY) = 3</usr/lib/terminfo/x/xterm> <0.000059>
+50495 08:17:33.203303 newfstatat(3</usr/lib/terminfo/x/xterm>, "", {st_mode=S_IFREG|0644, st_size=3772, ...}, AT_EMPTY_PATH) = 0 <0.000048>
+50495 08:17:33.203416 read(3</usr/lib/terminfo/x/xterm>, "\32\1=\0&\0\17\0\235\1\20\6xterm|xterm-debian|x"..., 32768) = 3772 <0.000466>
+50495 08:17:33.203941 read(3</usr/lib/terminfo/x/xterm>, "", 28672) = 0 <0.000085>
+50495 08:17:33.204106 close(3</usr/lib/terminfo/x/xterm>) = 0 <0.000046>
+50495 08:17:33.204209 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000044>
+50495 08:17:33.204309 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000044>
+50495 08:17:33.204407 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000044>
+50495 08:17:33.204506 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000044>
+50495 08:17:33.204604 ioctl(1</dev/pts/1<char 136:1>>, TIOCGWINSZ, {ws_row=30, ws_col=120, ws_xpixel=0, ws_ypixel=0}) = 0 <0.000045>
+50495 08:17:33.204713 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000045>
+50495 08:17:33.204815 ioctl(1</dev/pts/1<char 136:1>>, TIOCGWINSZ, {ws_row=30, ws_col=120, ws_xpixel=0, ws_ypixel=0}) = 0 <0.000045>
+50495 08:17:33.205041 brk(0xaaab0d665000) = 0xaaab0d665000 <0.000045>
+50495 08:17:33.205216 brk(0xaaab0d686000) = 0xaaab0d686000 <0.000045>
+50495 08:17:33.205380 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000047>
+50495 08:17:33.205506 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000038>
+50495 08:17:33.205589 ioctl(1</dev/pts/1<char 136:1>>, SNDCTL_TMR_STOP or TCSETSW, {B38400 opost isig -icanon echo ...}) = 0 <0.000039>
+50495 08:17:33.205681 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig -icanon echo ...}) = 0 <0.000043>
+50495 08:17:33.205765 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig -icanon echo ...}) = 0 <0.000045>
+50495 08:17:33.205857 ioctl(1</dev/pts/1<char 136:1>>, SNDCTL_TMR_STOP or TCSETSW, {B38400 opost isig -icanon -echo ...}) = 0 <0.000036>
+50495 08:17:33.205941 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig -icanon -echo ...}) = 0 <0.000035>
+50495 08:17:33.206036 rt_sigaction(SIGTSTP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000040>
+50495 08:17:33.206127 rt_sigaction(SIGTSTP, {sa_handler=0xffffbb3dd334, sa_mask=[], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000034>
+50495 08:17:33.206206 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000041>
+50495 08:17:33.206293 rt_sigaction(SIGINT, {sa_handler=0xffffbb3dd514, sa_mask=[], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000036>
+50495 08:17:33.206376 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000034>
+50495 08:17:33.206455 rt_sigaction(SIGTERM, {sa_handler=0xffffbb3dd514, sa_mask=[], sa_flags=SA_RESTART}, NULL, 8) = 0 <0.000037>
+50495 08:17:33.206545 rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000042>
+50495 08:17:33.206639 rt_sigaction(SIGWINCH, {sa_handler=0xffffbb3d4424, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000042>
+50495 08:17:33.206721 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig -icanon -echo ...}) = 0 <0.000036>
+50495 08:17:33.206975 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/nanorc", R_OK) = 0 <0.000047>
+50495 08:17:33.207069 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/nanorc", {st_mode=S_IFREG|0644, st_size=11204, ...}, 0) = 0 <0.000038>
+50495 08:17:33.207156 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/nanorc", O_RDONLY) = 3</etc/nanorc> <0.000047>
+50495 08:17:33.207262 newfstatat(3</etc/nanorc>, "", {st_mode=S_IFREG|0644, st_size=11204, ...}, AT_EMPTY_PATH) = 0 <0.000045>
+50495 08:17:33.207362 read(3</etc/nanorc>, "## Sample initialization file fo"..., 4096) = 4096 <0.000323>
+50495 08:17:33.207741 read(3</etc/nanorc>, "ank\n## string means the operatin"..., 4096) = 4096 <0.000043>
+50495 08:17:33.207840 read(3</etc/nanorc>, "a\n# set keycolor lightmagenta\n# "..., 4096) = 3012 <0.000042>
+50495 08:17:33.207936 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</usr/share/nano> <0.000095>
+50495 08:17:33.208092 newfstatat(4</usr/share/nano>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0 <0.000043>
+50495 08:17:33.208194 getdents64(4</usr/share/nano>, 0xaaab0d67df40 /* 46 entries */, 32768) = 1560 <0.000315>
+50495 08:17:33.208574 brk(0xaaab0d6a7000) = 0xaaab0d6a7000 <0.000042>
+50495 08:17:33.208680 getdents64(4</usr/share/nano>, 0xaaab0d67df40 /* 0 entries */, 32768) = 0 <0.000043>
+50495 08:17:33.208777 close(4</usr/share/nano>) = 0 <0.000047>
+50495 08:17:33.208878 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/asm.nanorc", R_OK) = 0 <0.000046>
+50495 08:17:33.208977 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/asm.nanorc", {st_mode=S_IFREG|0644, st_size=714, ...}, 0) = 0 <0.000044>
+50495 08:17:33.209076 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/asm.nanorc", O_RDONLY) = 4</usr/share/nano/asm.nanorc> <0.000043>
+50495 08:17:33.209175 newfstatat(4</usr/share/nano/asm.nanorc>, "", {st_mode=S_IFREG|0644, st_size=714, ...}, AT_EMPTY_PATH) = 0 <0.000046>
+50495 08:17:33.209282 read(4</usr/share/nano/asm.nanorc>, "## Syntax highlighting for assem"..., 4096) = 714 <0.000408>
+50495 08:17:33.209749 read(4</usr/share/nano/asm.nanorc>, "", 4096) = 0 <0.000050>
+50495 08:17:33.209858 close(4</usr/share/nano/asm.nanorc>) = 0 <0.000035>
+50495 08:17:33.209941 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/autoconf.nanorc", R_OK) = 0 <0.000041>
+50495 08:17:33.210026 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/autoconf.nanorc", {st_mode=S_IFREG|0644, st_size=635, ...}, 0) = 0 <0.000046>
+50495 08:17:33.210121 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/autoconf.nanorc", O_RDONLY) = 4</usr/share/nano/autoconf.nanorc> <0.000039>
+50495 08:17:33.210208 newfstatat(4</usr/share/nano/autoconf.nanorc>, "", {st_mode=S_IFREG|0644, st_size=635, ...}, AT_EMPTY_PATH) = 0 <0.000034>
+50495 08:17:33.210285 read(4</usr/share/nano/autoconf.nanorc>, "## Syntax highlighting for Autoc"..., 4096) = 635 <0.000099>
+50495 08:17:33.210444 read(4</usr/share/nano/autoconf.nanorc>, "", 4096) = 0 <0.000044>
+50495 08:17:33.210538 close(4</usr/share/nano/autoconf.nanorc>) = 0 <0.000038>
+50495 08:17:33.210632 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/awk.nanorc", R_OK) = 0 <0.000058>
+50495 08:17:33.210741 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/awk.nanorc", {st_mode=S_IFREG|0644, st_size=1339, ...}, 0) = 0 <0.000044>
+50495 08:17:33.210833 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/awk.nanorc", O_RDONLY) = 4</usr/share/nano/awk.nanorc> <0.000039>
+50495 08:17:33.210922 newfstatat(4</usr/share/nano/awk.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1339, ...}, AT_EMPTY_PATH) = 0 <0.000035>
+50495 08:17:33.211013 read(4</usr/share/nano/awk.nanorc>, "## Syntax highlighting for AWK s"..., 4096) = 1339 <0.000286>
+50495 08:17:33.211374 read(4</usr/share/nano/awk.nanorc>, "", 4096) = 0 <0.000040>
+50495 08:17:33.211461 close(4</usr/share/nano/awk.nanorc>) = 0 <0.000069>
+50495 08:17:33.211576 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/c.nanorc", R_OK) = 0 <0.000048>
+50495 08:17:33.211671 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/c.nanorc", {st_mode=S_IFREG|0644, st_size=1926, ...}, 0) = 0 <0.000045>
+50495 08:17:33.211761 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/c.nanorc", O_RDONLY) = 4</usr/share/nano/c.nanorc> <0.000049>
+50495 08:17:33.211862 newfstatat(4</usr/share/nano/c.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1926, ...}, AT_EMPTY_PATH) = 0 <0.000038>
+50495 08:17:33.211950 read(4</usr/share/nano/c.nanorc>, "## Syntax highlighting for C and"..., 4096) = 1926 <0.000157>
+50495 08:17:33.212182 read(4</usr/share/nano/c.nanorc>, "", 4096) = 0 <0.000039>
+50495 08:17:33.212270 close(4</usr/share/nano/c.nanorc>) = 0 <0.000039>
+50495 08:17:33.212357 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/changelog.nanorc", R_OK) = 0 <0.000059>
+50495 08:17:33.212464 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/changelog.nanorc", {st_mode=S_IFREG|0644, st_size=790, ...}, 0) = 0 <0.000046>
+50495 08:17:33.212563 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/changelog.nanorc", O_RDONLY) = 4</usr/share/nano/changelog.nanorc> <0.000044>
+50495 08:17:33.212660 newfstatat(4</usr/share/nano/changelog.nanorc>, "", {st_mode=S_IFREG|0644, st_size=790, ...}, AT_EMPTY_PATH) = 0 <0.000042>
+50495 08:17:33.212758 read(4</usr/share/nano/changelog.nanorc>, "## Syntax highlighting for Chang"..., 4096) = 790 <0.000126>
+50495 08:17:33.212948 read(4</usr/share/nano/changelog.nanorc>, "", 4096) = 0 <0.000045>
+50495 08:17:33.213044 close(4</usr/share/nano/changelog.nanorc>) = 0 <0.000039>
+50495 08:17:33.213128 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/cmake.nanorc", R_OK) = 0 <0.000070>
+50495 08:17:33.213250 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/cmake.nanorc", {st_mode=S_IFREG|0644, st_size=824, ...}, 0) = 0 <0.000040>
+50495 08:17:33.213344 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/cmake.nanorc", O_RDONLY) = 4</usr/share/nano/cmake.nanorc> <0.000049>
+50495 08:17:33.213447 newfstatat(4</usr/share/nano/cmake.nanorc>, "", {st_mode=S_IFREG|0644, st_size=824, ...}, AT_EMPTY_PATH) = 0 <0.000055>
+50495 08:17:33.213568 read(4</usr/share/nano/cmake.nanorc>, "## Syntax highlighting for CMake"..., 4096) = 824 <0.000117>
+50495 08:17:33.213754 read(4</usr/share/nano/cmake.nanorc>, "", 4096) = 0 <0.000047>
+50495 08:17:33.213868 close(4</usr/share/nano/cmake.nanorc>) = 0 <0.000050>
+50495 08:17:33.213981 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/css.nanorc", R_OK) = 0 <0.000044>
+50495 08:17:33.214081 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/css.nanorc", {st_mode=S_IFREG|0644, st_size=485, ...}, 0) = 0 <0.000043>
+50495 08:17:33.214182 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/css.nanorc", O_RDONLY) = 4</usr/share/nano/css.nanorc> <0.000061>
+50495 08:17:33.214320 newfstatat(4</usr/share/nano/css.nanorc>, "", {st_mode=S_IFREG|0644, st_size=485, ...}, AT_EMPTY_PATH) = 0 <0.000055>
+50495 08:17:33.214444 read(4</usr/share/nano/css.nanorc>, "## Syntax highlighting for CSS f"..., 4096) = 485 <0.000118>
+50495 08:17:33.214633 read(4</usr/share/nano/css.nanorc>, "", 4096) = 0 <0.000048>
+50495 08:17:33.214752 close(4</usr/share/nano/css.nanorc>) = 0 <0.000054>
+50495 08:17:33.214854 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/debian.nanorc", R_OK) = 0 <0.000187>
+50495 08:17:33.215106 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/debian.nanorc", {st_mode=S_IFREG|0644, st_size=801, ...}, 0) = 0 <0.000056>
+50495 08:17:33.215213 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/debian.nanorc", O_RDONLY) = 4</usr/share/nano/debian/debian.nanorc> <0.000054>
+50495 08:17:33.215341 newfstatat(4</usr/share/nano/debian/debian.nanorc>, "", {st_mode=S_IFREG|0644, st_size=801, ...}, AT_EMPTY_PATH) = 0 <0.000067>
+50495 08:17:33.215470 read(4</usr/share/nano/debian/debian.nanorc>, "## Syntax highlighting for apt's"..., 4096) = 801 <0.000186>
+50495 08:17:33.215720 read(4</usr/share/nano/debian/debian.nanorc>, "", 4096) = 0 <0.000041>
+50495 08:17:33.215812 close(4</usr/share/nano/debian/debian.nanorc>) = 0 <0.000041>
+50495 08:17:33.215907 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/default.nanorc", R_OK) = 0 <0.000073>
+50495 08:17:33.216041 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/default.nanorc", {st_mode=S_IFREG|0644, st_size=773, ...}, 0) = 0 <0.000042>
+50495 08:17:33.216138 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/default.nanorc", O_RDONLY) = 4</usr/share/nano/default.nanorc> <0.000042>
+50495 08:17:33.216232 newfstatat(4</usr/share/nano/default.nanorc>, "", {st_mode=S_IFREG|0644, st_size=773, ...}, AT_EMPTY_PATH) = 0 <0.000041>
+50495 08:17:33.216326 read(4</usr/share/nano/default.nanorc>, "## This is an example of a defau"..., 4096) = 773 <0.000103>
+50495 08:17:33.216487 read(4</usr/share/nano/default.nanorc>, "", 4096) = 0 <0.000040>
+50495 08:17:33.216580 close(4</usr/share/nano/default.nanorc>) = 0 <0.000041>
+50495 08:17:33.216671 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/elisp.nanorc", R_OK) = 0 <0.000043>
+50495 08:17:33.216766 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/elisp.nanorc", {st_mode=S_IFREG|0644, st_size=1108, ...}, 0) = 0 <0.000041>
+50495 08:17:33.216859 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/elisp.nanorc", O_RDONLY) = 4</usr/share/nano/elisp.nanorc> <0.000042>
+50495 08:17:33.216955 newfstatat(4</usr/share/nano/elisp.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1108, ...}, AT_EMPTY_PATH) = 0 <0.000041>
+50495 08:17:33.217049 read(4</usr/share/nano/elisp.nanorc>, "## Syntax highlighting for Emacs"..., 4096) = 1108 <0.000114>
+50495 08:17:33.217232 read(4</usr/share/nano/elisp.nanorc>, "", 4096) = 0 <0.000044>
+50495 08:17:33.217329 close(4</usr/share/nano/elisp.nanorc>) = 0 <0.000041>
+50495 08:17:33.217422 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/email.nanorc", R_OK) = 0 <0.000053>
+50495 08:17:33.217522 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/email.nanorc", {st_mode=S_IFREG|0644, st_size=340, ...}, 0) = 0 <0.000040>
+50495 08:17:33.217603 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/email.nanorc", O_RDONLY) = 4</usr/share/nano/email.nanorc> <0.000034>
+50495 08:17:33.217685 newfstatat(4</usr/share/nano/email.nanorc>, "", {st_mode=S_IFREG|0644, st_size=340, ...}, AT_EMPTY_PATH) = 0 <0.000033>
+50495 08:17:33.217765 read(4</usr/share/nano/email.nanorc>, "## Syntax highlighting for email"..., 4096) = 340 <0.000105>
+50495 08:17:33.217918 read(4</usr/share/nano/email.nanorc>, "", 4096) = 0 <0.000034>
+50495 08:17:33.218001 close(4</usr/share/nano/email.nanorc>) = 0 <0.000035>
+50495 08:17:33.218082 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/go.nanorc", R_OK) = 0 <0.000039>
+50495 08:17:33.218165 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/go.nanorc", {st_mode=S_IFREG|0644, st_size=1446, ...}, 0) = 0 <0.000037>
+50495 08:17:33.218245 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/go.nanorc", O_RDONLY) = 4</usr/share/nano/go.nanorc> <0.000037>
+50495 08:17:33.218329 newfstatat(4</usr/share/nano/go.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1446, ...}, AT_EMPTY_PATH) = 0 <0.000037>
+50495 08:17:33.218413 read(4</usr/share/nano/go.nanorc>, "## Syntax highlighting for Go.\n\n"..., 4096) = 1446 <0.000088>
+50495 08:17:33.218549 read(4</usr/share/nano/go.nanorc>, "", 4096) = 0 <0.000037>
+50495 08:17:33.218634 close(4</usr/share/nano/go.nanorc>) = 0 <0.000043>
+50495 08:17:33.218723 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/groff.nanorc", R_OK) = 0 <0.000042>
+50495 08:17:33.218811 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/groff.nanorc", {st_mode=S_IFREG|0644, st_size=742, ...}, 0) = 0 <0.000038>
+50495 08:17:33.218897 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/groff.nanorc", O_RDONLY) = 4</usr/share/nano/groff.nanorc> <0.000038>
+50495 08:17:33.218976 newfstatat(4</usr/share/nano/groff.nanorc>, "", {st_mode=S_IFREG|0644, st_size=742, ...}, AT_EMPTY_PATH) = 0 <0.000034>
+50495 08:17:33.219056 read(4</usr/share/nano/groff.nanorc>, "## Syntax highlighting for groff"..., 4096) = 742 <0.000100>
+50495 08:17:33.219213 read(4</usr/share/nano/groff.nanorc>, "", 4096) = 0 <0.000037>
+50495 08:17:33.219294 close(4</usr/share/nano/groff.nanorc>) = 0 <0.000036>
+50495 08:17:33.219367 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/guile.nanorc", R_OK) = 0 <0.000040>
+50495 08:17:33.219446 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/guile.nanorc", {st_mode=S_IFREG|0644, st_size=562, ...}, 0) = 0 <0.000070>
+50495 08:17:33.219554 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/guile.nanorc", O_RDONLY) = 4</usr/share/nano/guile.nanorc> <0.000048>
+50495 08:17:33.219656 newfstatat(4</usr/share/nano/guile.nanorc>, "", {st_mode=S_IFREG|0644, st_size=562, ...}, AT_EMPTY_PATH) = 0 <0.000038>
+50495 08:17:33.219755 read(4</usr/share/nano/guile.nanorc>, "## Syntax highlighting for Guile"..., 4096) = 562 <0.000257>
+50495 08:17:33.220069 read(4</usr/share/nano/guile.nanorc>, "", 4096) = 0 <0.000040>
+50495 08:17:33.220159 close(4</usr/share/nano/guile.nanorc>) = 0 <0.000041>
+50495 08:17:33.220248 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/haskell.nanorc", R_OK) = 0 <0.000144>
+50495 08:17:33.220439 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/haskell.nanorc", {st_mode=S_IFREG|0644, st_size=1009, ...}, 0) = 0 <0.000040>
+50495 08:17:33.220535 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/haskell.nanorc", O_RDONLY) = 4</usr/share/nano/extra/haskell.nanorc> <0.000041>
+50495 08:17:33.220632 newfstatat(4</usr/share/nano/extra/haskell.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1009, ...}, AT_EMPTY_PATH) = 0 <0.000039>
+50495 08:17:33.220727 read(4</usr/share/nano/extra/haskell.nanorc>, "## Syntax highlighting for Haske"..., 4096) = 1009 <0.000101>
+50495 08:17:33.220888 read(4</usr/share/nano/extra/haskell.nanorc>, "", 4096) = 0 <0.000040>
+50495 08:17:33.220976 close(4</usr/share/nano/extra/haskell.nanorc>) = 0 <0.000034>
+50495 08:17:33.221056 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/html.nanorc", R_OK) = 0 <0.000050>
+50495 08:17:33.221152 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/html.nanorc", {st_mode=S_IFREG|0644, st_size=1252, ...}, 0) = 0 <0.000039>
+50495 08:17:33.221245 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/html.nanorc", O_RDONLY) = 4</usr/share/nano/html.nanorc> <0.000041>
+50495 08:17:33.221335 newfstatat(4</usr/share/nano/html.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1252, ...}, AT_EMPTY_PATH) = 0 <0.000034>
+50495 08:17:33.221427 read(4</usr/share/nano/html.nanorc>, "## Syntax highlighting for HTML."..., 4096) = 1252 <0.000114>
+50495 08:17:33.221592 read(4</usr/share/nano/html.nanorc>, "", 4096) = 0 <0.000030>
+50495 08:17:33.221663 close(4</usr/share/nano/html.nanorc>) = 0 <0.000031>
+50495 08:17:33.221733 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/java.nanorc", R_OK) = 0 <0.000046>
+50495 08:17:33.221817 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/java.nanorc", {st_mode=S_IFREG|0644, st_size=654, ...}, 0) = 0 <0.000036>
+50495 08:17:33.221898 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/java.nanorc", O_RDONLY) = 4</usr/share/nano/java.nanorc> <0.000042>
+50495 08:17:33.221982 newfstatat(4</usr/share/nano/java.nanorc>, "", {st_mode=S_IFREG|0644, st_size=654, ...}, AT_EMPTY_PATH) = 0 <0.000036>
+50495 08:17:33.222065 read(4</usr/share/nano/java.nanorc>, "## Syntax highlighting for Java."..., 4096) = 654 <0.000100>
+50495 08:17:33.222214 read(4</usr/share/nano/java.nanorc>, "", 4096) = 0 <0.000031>
+50495 08:17:33.222295 close(4</usr/share/nano/java.nanorc>) = 0 <0.000038>
+50495 08:17:33.222380 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/javascript.nanorc", R_OK) = 0 <0.000054>
+50495 08:17:33.222483 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/javascript.nanorc", {st_mode=S_IFREG|0644, st_size=822, ...}, 0) = 0 <0.000035>
+50495 08:17:33.222564 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/javascript.nanorc", O_RDONLY) = 4</usr/share/nano/javascript.nanorc> <0.000041>
+50495 08:17:33.222657 newfstatat(4</usr/share/nano/javascript.nanorc>, "", {st_mode=S_IFREG|0644, st_size=822, ...}, AT_EMPTY_PATH) = 0 <0.000035>
+50495 08:17:33.222746 read(4</usr/share/nano/javascript.nanorc>, "## Syntax highlighting for Javas"..., 4096) = 822 <0.000099>
+50495 08:17:33.222885 read(4</usr/share/nano/javascript.nanorc>, "", 4096) = 0 <0.000038>
+50495 08:17:33.222961 close(4</usr/share/nano/javascript.nanorc>) = 0 <0.000037>
+50495 08:17:33.223045 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/json.nanorc", R_OK) = 0 <0.000053>
+50495 08:17:33.223143 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/json.nanorc", {st_mode=S_IFREG|0644, st_size=805, ...}, 0) = 0 <0.000047>
+50495 08:17:33.223230 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/json.nanorc", O_RDONLY) = 4</usr/share/nano/json.nanorc> <0.000039>
+50495 08:17:33.223314 newfstatat(4</usr/share/nano/json.nanorc>, "", {st_mode=S_IFREG|0644, st_size=805, ...}, AT_EMPTY_PATH) = 0 <0.000039>
+50495 08:17:33.223395 read(4</usr/share/nano/json.nanorc>, "## Syntax highlighting for JSON "..., 4096) = 805 <0.000238>
+50495 08:17:33.223689 read(4</usr/share/nano/json.nanorc>, "", 4096) = 0 <0.000034>
+50495 08:17:33.223765 close(4</usr/share/nano/json.nanorc>) = 0 <0.000033>
+50495 08:17:33.223838 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/lua.nanorc", R_OK) = 0 <0.000043>
+50495 08:17:33.223923 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/lua.nanorc", {st_mode=S_IFREG|0644, st_size=2461, ...}, 0) = 0 <0.000032>
+50495 08:17:33.223999 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/lua.nanorc", O_RDONLY) = 4</usr/share/nano/lua.nanorc> <0.000036>
+50495 08:17:33.224081 newfstatat(4</usr/share/nano/lua.nanorc>, "", {st_mode=S_IFREG|0644, st_size=2461, ...}, AT_EMPTY_PATH) = 0 <0.000033>
+50495 08:17:33.224156 read(4</usr/share/nano/lua.nanorc>, "## Syntax highlighting for Lua.\n"..., 4096) = 2461 <0.000102>
+50495 08:17:33.224308 read(4</usr/share/nano/lua.nanorc>, "", 4096) = 0 <0.000033>
+50495 08:17:33.224382 close(4</usr/share/nano/lua.nanorc>) = 0 <0.000035>
+50495 08:17:33.224458 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/makefile.nanorc", R_OK) = 0 <0.000044>
+50495 08:17:33.224545 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/makefile.nanorc", {st_mode=S_IFREG|0644, st_size=536, ...}, 0) = 0 <0.000034>
+50495 08:17:33.224623 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/makefile.nanorc", O_RDONLY) = 4</usr/share/nano/makefile.nanorc> <0.000035>
+50495 08:17:33.224702 newfstatat(4</usr/share/nano/makefile.nanorc>, "", {st_mode=S_IFREG|0644, st_size=536, ...}, AT_EMPTY_PATH) = 0 <0.000033>
+50495 08:17:33.224776 read(4</usr/share/nano/makefile.nanorc>, "## Syntax highlighting for Makef"..., 4096) = 536 <0.000097>
+50495 08:17:33.224930 read(4</usr/share/nano/makefile.nanorc>, "", 4096) = 0 <0.000033>
+50495 08:17:33.225004 close(4</usr/share/nano/makefile.nanorc>) = 0 <0.000033>
+50495 08:17:33.225077 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/man.nanorc", R_OK) = 0 <0.000042>
+50495 08:17:33.225159 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/man.nanorc", {st_mode=S_IFREG|0644, st_size=717, ...}, 0) = 0 <0.000032>
+50495 08:17:33.225244 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/man.nanorc", O_RDONLY) = 4</usr/share/nano/man.nanorc> <0.000035>
+50495 08:17:33.225328 newfstatat(4</usr/share/nano/man.nanorc>, "", {st_mode=S_IFREG|0644, st_size=717, ...}, AT_EMPTY_PATH) = 0 <0.000042>
+50495 08:17:33.225419 read(4</usr/share/nano/man.nanorc>, "## Syntax highlighting for man p"..., 4096) = 717 <0.000112>
+50495 08:17:33.225587 read(4</usr/share/nano/man.nanorc>, "", 4096) = 0 <0.000035>
+50495 08:17:33.225659 close(4</usr/share/nano/man.nanorc>) = 0 <0.000032>
+50495 08:17:33.225728 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/markdown.nanorc", R_OK) = 0 <0.000058>
+50495 08:17:33.225835 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/markdown.nanorc", {st_mode=S_IFREG|0644, st_size=947, ...}, 0) = 0 <0.000043>
+50495 08:17:33.225931 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/markdown.nanorc", O_RDONLY) = 4</usr/share/nano/markdown.nanorc> <0.000036>
+50495 08:17:33.226009 newfstatat(4</usr/share/nano/markdown.nanorc>, "", {st_mode=S_IFREG|0644, st_size=947, ...}, AT_EMPTY_PATH) = 0 <0.000041>
+50495 08:17:33.226092 read(4</usr/share/nano/markdown.nanorc>, "## Syntax highlighting for Markd"..., 4096) = 947 <0.000097>
+50495 08:17:33.226247 read(4</usr/share/nano/markdown.nanorc>, "", 4096) = 0 <0.000028>
+50495 08:17:33.226322 close(4</usr/share/nano/markdown.nanorc>) = 0 <0.000028>
+50495 08:17:33.226384 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nanohelp.nanorc", R_OK) = 0 <0.000036>
+50495 08:17:33.226462 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nanohelp.nanorc", {st_mode=S_IFREG|0644, st_size=594, ...}, 0) = 0 <0.000039>
+50495 08:17:33.226539 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nanohelp.nanorc", O_RDONLY) = 4</usr/share/nano/nanohelp.nanorc> <0.000036>
+50495 08:17:33.226620 newfstatat(4</usr/share/nano/nanohelp.nanorc>, "", {st_mode=S_IFREG|0644, st_size=594, ...}, AT_EMPTY_PATH) = 0 <0.000033>
+50495 08:17:33.226695 read(4</usr/share/nano/nanohelp.nanorc>, "## This is meant for highlightin"..., 4096) = 594 <0.000124>
+50495 08:17:33.226873 read(4</usr/share/nano/nanohelp.nanorc>, "", 4096) = 0 <0.000036>
+50495 08:17:33.226946 close(4</usr/share/nano/nanohelp.nanorc>) = 0 <0.000041>
+50495 08:17:33.227029 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nanorc.nanorc", R_OK) = 0 <0.000047>
+50495 08:17:33.227116 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nanorc.nanorc", {st_mode=S_IFREG|0644, st_size=3338, ...}, 0) = 0 <0.000037>
+50495 08:17:33.227200 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nanorc.nanorc", O_RDONLY) = 4</usr/share/nano/nanorc.nanorc> <0.000032>
+50495 08:17:33.227275 newfstatat(4</usr/share/nano/nanorc.nanorc>, "", {st_mode=S_IFREG|0644, st_size=3338, ...}, AT_EMPTY_PATH) = 0 <0.000032>
+50495 08:17:33.227349 read(4</usr/share/nano/nanorc.nanorc>, "## Syntax highlighting for nanor"..., 4096) = 3338 <0.000103>
+50495 08:17:33.227524 read(4</usr/share/nano/nanorc.nanorc>, "", 4096) = 0 <0.000037>
+50495 08:17:33.227605 close(4</usr/share/nano/nanorc.nanorc>) = 0 <0.000033>
+50495 08:17:33.227679 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nftables.nanorc", R_OK) = 0 <0.000047>
+50495 08:17:33.227766 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nftables.nanorc", {st_mode=S_IFREG|0644, st_size=927, ...}, 0) = 0 <0.000032>
+50495 08:17:33.227841 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/nftables.nanorc", O_RDONLY) = 4</usr/share/nano/nftables.nanorc> <0.000031>
+50495 08:17:33.227916 newfstatat(4</usr/share/nano/nftables.nanorc>, "", {st_mode=S_IFREG|0644, st_size=927, ...}, AT_EMPTY_PATH) = 0 <0.000037>
+50495 08:17:33.228017 read(4</usr/share/nano/nftables.nanorc>, "## Syntax highlighting for the p"..., 4096) = 927 <0.000091>
+50495 08:17:33.228169 read(4</usr/share/nano/nftables.nanorc>, "", 4096) = 0 <0.000036>
+50495 08:17:33.228252 close(4</usr/share/nano/nftables.nanorc>) = 0 <0.000032>
+50495 08:17:33.228323 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/objc.nanorc", R_OK) = 0 <0.000043>
+50495 08:17:33.228406 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/objc.nanorc", {st_mode=S_IFREG|0644, st_size=1487, ...}, 0) = 0 <0.000031>
+50495 08:17:33.228479 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/objc.nanorc", O_RDONLY) = 4</usr/share/nano/objc.nanorc> <0.000043>
+50495 08:17:33.228568 newfstatat(4</usr/share/nano/objc.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1487, ...}, AT_EMPTY_PATH) = 0 <0.000033>
+50495 08:17:33.228647 read(4</usr/share/nano/objc.nanorc>, "## Syntax highlighting for C/C++"..., 4096) = 1487 <0.000088>
+50495 08:17:33.228787 read(4</usr/share/nano/objc.nanorc>, "", 4096) = 0 <0.000032>
+50495 08:17:33.228861 close(4</usr/share/nano/objc.nanorc>) = 0 <0.000036>
+50495 08:17:33.228945 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/ocaml.nanorc", R_OK) = 0 <0.000042>
+50495 08:17:33.229032 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/ocaml.nanorc", {st_mode=S_IFREG|0644, st_size=831, ...}, 0) = 0 <0.000040>
+50495 08:17:33.229123 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/ocaml.nanorc", O_RDONLY) = 4</usr/share/nano/ocaml.nanorc> <0.000034>
+50495 08:17:33.229204 newfstatat(4</usr/share/nano/ocaml.nanorc>, "", {st_mode=S_IFREG|0644, st_size=831, ...}, AT_EMPTY_PATH) = 0 <0.000033>
+50495 08:17:33.229278 read(4</usr/share/nano/ocaml.nanorc>, "## Syntax highlighting for OCaml"..., 4096) = 831 <0.000088>
+50495 08:17:33.229404 read(4</usr/share/nano/ocaml.nanorc>, "", 4096) = 0 <0.000026>
+50495 08:17:33.229472 close(4</usr/share/nano/ocaml.nanorc>) = 0 <0.000038>
+50495 08:17:33.229557 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/patch.nanorc", R_OK) = 0 <0.000037>
+50495 08:17:33.229637 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/patch.nanorc", {st_mode=S_IFREG|0644, st_size=600, ...}, 0) = 0 <0.000030>
+50495 08:17:33.229701 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/patch.nanorc", O_RDONLY) = 4</usr/share/nano/patch.nanorc> <0.000051>
+50495 08:17:33.229789 newfstatat(4</usr/share/nano/patch.nanorc>, "", {st_mode=S_IFREG|0644, st_size=600, ...}, AT_EMPTY_PATH) = 0 <0.000039>
+50495 08:17:33.229869 read(4</usr/share/nano/patch.nanorc>, "## Syntax highlighting for patch"..., 4096) = 600 <0.000082>
+50495 08:17:33.229997 read(4</usr/share/nano/patch.nanorc>, "", 4096) = 0 <0.000038>
+50495 08:17:33.230076 close(4</usr/share/nano/patch.nanorc>) = 0 <0.000032>
+50495 08:17:33.230147 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/perl.nanorc", R_OK) = 0 <0.000039>
+50495 08:17:33.230226 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/perl.nanorc", {st_mode=S_IFREG|0644, st_size=1661, ...}, 0) = 0 <0.000033>
+50495 08:17:33.230299 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/perl.nanorc", O_RDONLY) = 4</usr/share/nano/perl.nanorc> <0.000033>
+50495 08:17:33.230380 newfstatat(4</usr/share/nano/perl.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1661, ...}, AT_EMPTY_PATH) = 0 <0.000028>
+50495 08:17:33.230446 read(4</usr/share/nano/perl.nanorc>, "## Syntax highlighting for Perl."..., 4096) = 1661 <0.000105>
+50495 08:17:33.230605 read(4</usr/share/nano/perl.nanorc>, "", 4096) = 0 <0.000031>
+50495 08:17:33.230683 close(4</usr/share/nano/perl.nanorc>) = 0 <0.000038>
+50495 08:17:33.230763 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/php.nanorc", R_OK) = 0 <0.000050>
+50495 08:17:33.230859 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/php.nanorc", {st_mode=S_IFREG|0644, st_size=1081, ...}, 0) = 0 <0.000029>
+50495 08:17:33.230941 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/php.nanorc", O_RDONLY) = 4</usr/share/nano/php.nanorc> <0.000032>
+50495 08:17:33.231014 newfstatat(4</usr/share/nano/php.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1081, ...}, AT_EMPTY_PATH) = 0 <0.000034>
+50495 08:17:33.231083 read(4</usr/share/nano/php.nanorc>, "## Syntax highlighting for PHP.\n"..., 4096) = 1081 <0.000091>
+50495 08:17:33.231217 read(4</usr/share/nano/php.nanorc>, "", 4096) = 0 <0.000031>
+50495 08:17:33.231282 close(4</usr/share/nano/php.nanorc>) = 0 <0.000031>
+50495 08:17:33.231351 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/po.nanorc", R_OK) = 0 <0.000044>
+50495 08:17:33.231437 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/po.nanorc", {st_mode=S_IFREG|0644, st_size=1181, ...}, 0) = 0 <0.000034>
+50495 08:17:33.231523 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/po.nanorc", O_RDONLY) = 4</usr/share/nano/po.nanorc> <0.000035>
+50495 08:17:33.231602 newfstatat(4</usr/share/nano/po.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1181, ...}, AT_EMPTY_PATH) = 0 <0.000031>
+50495 08:17:33.231674 read(4</usr/share/nano/po.nanorc>, "## Syntax highlighting for PO fi"..., 4096) = 1181 <0.000091>
+50495 08:17:33.231808 read(4</usr/share/nano/po.nanorc>, "", 4096) = 0 <0.000027>
+50495 08:17:33.231869 close(4</usr/share/nano/po.nanorc>) = 0 <0.000030>
+50495 08:17:33.231932 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/python.nanorc", R_OK) = 0 <0.000038>
+50495 08:17:33.232005 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/python.nanorc", {st_mode=S_IFREG|0644, st_size=1365, ...}, 0) = 0 <0.000027>
+50495 08:17:33.232067 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/python.nanorc", O_RDONLY) = 4</usr/share/nano/python.nanorc> <0.000027>
+50495 08:17:33.232130 newfstatat(4</usr/share/nano/python.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1365, ...}, AT_EMPTY_PATH) = 0 <0.000026>
+50495 08:17:33.232192 read(4</usr/share/nano/python.nanorc>, "## Syntax highlighting for Pytho"..., 4096) = 1365 <0.000077>
+50495 08:17:33.232331 read(4</usr/share/nano/python.nanorc>, "", 4096) = 0 <0.000026>
+50495 08:17:33.232392 close(4</usr/share/nano/python.nanorc>) = 0 <0.000026>
+50495 08:17:33.232451 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/ruby.nanorc", R_OK) = 0 <0.000035>
+50495 08:17:33.232520 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/ruby.nanorc", {st_mode=S_IFREG|0644, st_size=1343, ...}, 0) = 0 <0.000027>
+50495 08:17:33.232581 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/ruby.nanorc", O_RDONLY) = 4</usr/share/nano/ruby.nanorc> <0.000027>
+50495 08:17:33.232645 newfstatat(4</usr/share/nano/ruby.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1343, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+50495 08:17:33.232707 read(4</usr/share/nano/ruby.nanorc>, "## Syntax highlighting for Ruby."..., 4096) = 1343 <0.000076>
+50495 08:17:33.232825 read(4</usr/share/nano/ruby.nanorc>, "", 4096) = 0 <0.000026>
+50495 08:17:33.232885 close(4</usr/share/nano/ruby.nanorc>) = 0 <0.000026>
+50495 08:17:33.232945 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/rust.nanorc", R_OK) = 0 <0.000037>
+50495 08:17:33.233015 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/rust.nanorc", {st_mode=S_IFREG|0644, st_size=1036, ...}, 0) = 0 <0.000027>
+50495 08:17:33.233077 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/rust.nanorc", O_RDONLY) = 4</usr/share/nano/rust.nanorc> <0.000027>
+50495 08:17:33.233140 newfstatat(4</usr/share/nano/rust.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1036, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+50495 08:17:33.233202 read(4</usr/share/nano/rust.nanorc>, "## Syntax highlighting for Rust."..., 4096) = 1036 <0.000081>
+50495 08:17:33.233326 read(4</usr/share/nano/rust.nanorc>, "", 4096) = 0 <0.000026>
+50495 08:17:33.233386 close(4</usr/share/nano/rust.nanorc>) = 0 <0.000030>
+50495 08:17:33.233454 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/sh.nanorc", R_OK) = 0 <0.000057>
+50495 08:17:33.233555 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/sh.nanorc", {st_mode=S_IFREG|0644, st_size=1527, ...}, 0) = 0 <0.000037>
+50495 08:17:33.233633 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/sh.nanorc", O_RDONLY) = 4</usr/share/nano/sh.nanorc> <0.000031>
+50495 08:17:33.233710 newfstatat(4</usr/share/nano/sh.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1527, ...}, AT_EMPTY_PATH) = 0 <0.000032>
+50495 08:17:33.233778 read(4</usr/share/nano/sh.nanorc>, "## Syntax highlighting for Bourn"..., 4096) = 1527 <0.000099>
+50495 08:17:33.233946 read(4</usr/share/nano/sh.nanorc>, "", 4096) = 0 <0.000035>
+50495 08:17:33.234023 close(4</usr/share/nano/sh.nanorc>) = 0 <0.000034>
+50495 08:17:33.234098 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/sql.nanorc", R_OK) = 0 <0.000042>
+50495 08:17:33.234183 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/sql.nanorc", {st_mode=S_IFREG|0644, st_size=2406, ...}, 0) = 0 <0.000032>
+50495 08:17:33.234256 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/sql.nanorc", O_RDONLY) = 4</usr/share/nano/sql.nanorc> <0.000030>
+50495 08:17:33.234325 newfstatat(4</usr/share/nano/sql.nanorc>, "", {st_mode=S_IFREG|0644, st_size=2406, ...}, AT_EMPTY_PATH) = 0 <0.000031>
+50495 08:17:33.234392 read(4</usr/share/nano/sql.nanorc>, "## Syntax highlighting for (Post"..., 4096) = 2406 <0.000094>
+50495 08:17:33.234531 brk(0xaaab0d6c8000) = 0xaaab0d6c8000 <0.000034>
+50495 08:17:33.234605 read(4</usr/share/nano/sql.nanorc>, "", 4096) = 0 <0.000038>
+50495 08:17:33.234683 close(4</usr/share/nano/sql.nanorc>) = 0 <0.000030>
+50495 08:17:33.234763 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/tcl.nanorc", R_OK) = 0 <0.000033>
+50495 08:17:33.234836 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/tcl.nanorc", {st_mode=S_IFREG|0644, st_size=2020, ...}, 0) = 0 <0.000033>
+50495 08:17:33.234912 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/tcl.nanorc", O_RDONLY) = 4</usr/share/nano/tcl.nanorc> <0.000027>
+50495 08:17:33.234973 newfstatat(4</usr/share/nano/tcl.nanorc>, "", {st_mode=S_IFREG|0644, st_size=2020, ...}, AT_EMPTY_PATH) = 0 <0.000043>
+50495 08:17:33.235057 read(4</usr/share/nano/tcl.nanorc>, "## Syntax highlighting for Tcl a"..., 4096) = 2020 <0.000104>
+50495 08:17:33.235207 read(4</usr/share/nano/tcl.nanorc>, "", 4096) = 0 <0.000029>
+50495 08:17:33.235278 close(4</usr/share/nano/tcl.nanorc>) = 0 <0.000032>
+50495 08:17:33.235358 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/tex.nanorc", R_OK) = 0 <0.000039>
+50495 08:17:33.235432 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/tex.nanorc", {st_mode=S_IFREG|0644, st_size=199, ...}, 0) = 0 <0.000034>
+50495 08:17:33.235530 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/tex.nanorc", O_RDONLY) = 4</usr/share/nano/tex.nanorc> <0.000033>
+50495 08:17:33.235607 newfstatat(4</usr/share/nano/tex.nanorc>, "", {st_mode=S_IFREG|0644, st_size=199, ...}, AT_EMPTY_PATH) = 0 <0.000031>
+50495 08:17:33.235677 read(4</usr/share/nano/tex.nanorc>, "## Syntax highlighting for TeX f"..., 4096) = 199 <0.000076>
+50495 08:17:33.235797 read(4</usr/share/nano/tex.nanorc>, "", 4096) = 0 <0.000030>
+50495 08:17:33.235864 close(4</usr/share/nano/tex.nanorc>) = 0 <0.000027>
+50495 08:17:33.235925 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/texinfo.nanorc", R_OK) = 0 <0.000047>
+50495 08:17:33.236007 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/texinfo.nanorc", {st_mode=S_IFREG|0644, st_size=834, ...}, 0) = 0 <0.000027>
+50495 08:17:33.236069 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/texinfo.nanorc", O_RDONLY) = 4</usr/share/nano/texinfo.nanorc> <0.000028>
+50495 08:17:33.236133 newfstatat(4</usr/share/nano/texinfo.nanorc>, "", {st_mode=S_IFREG|0644, st_size=834, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+50495 08:17:33.236195 read(4</usr/share/nano/texinfo.nanorc>, "## Syntax highlighting for Texin"..., 4096) = 834 <0.000077>
+50495 08:17:33.236313 read(4</usr/share/nano/texinfo.nanorc>, "", 4096) = 0 <0.000027>
+50495 08:17:33.236374 close(4</usr/share/nano/texinfo.nanorc>) = 0 <0.000027>
+50495 08:17:33.236434 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/xml.nanorc", R_OK) = 0 <0.000036>
+50495 08:17:33.236503 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/xml.nanorc", {st_mode=S_IFREG|0644, st_size=529, ...}, 0) = 0 <0.000034>
+50495 08:17:33.236574 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/xml.nanorc", O_RDONLY) = 4</usr/share/nano/xml.nanorc> <0.000031>
+50495 08:17:33.236642 newfstatat(4</usr/share/nano/xml.nanorc>, "", {st_mode=S_IFREG|0644, st_size=529, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+50495 08:17:33.236705 read(4</usr/share/nano/xml.nanorc>, "## Syntax highlighting for XML f"..., 4096) = 529 <0.000078>
+50495 08:17:33.236832 read(4</usr/share/nano/xml.nanorc>, "", 4096) = 0 <0.000027>
+50495 08:17:33.236893 close(4</usr/share/nano/xml.nanorc>) = 0 <0.000026>
+50495 08:17:33.236952 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/yaml.nanorc", R_OK) = 0 <0.000031>
+50495 08:17:33.237017 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/yaml.nanorc", {st_mode=S_IFREG|0644, st_size=1368, ...}, 0) = 0 <0.000027>
+50495 08:17:33.237079 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/yaml.nanorc", O_RDONLY) = 4</usr/share/nano/yaml.nanorc> <0.000028>
+50495 08:17:33.237144 newfstatat(4</usr/share/nano/yaml.nanorc>, "", {st_mode=S_IFREG|0644, st_size=1368, ...}, AT_EMPTY_PATH) = 0 <0.000027>
+50495 08:17:33.237208 read(4</usr/share/nano/yaml.nanorc>, "## Syntax highlighting for YAML "..., 4096) = 1368 <0.000080>
+50495 08:17:33.237335 read(4</usr/share/nano/yaml.nanorc>, "", 4096) = 0 <0.000028>
+50495 08:17:33.237399 close(4</usr/share/nano/yaml.nanorc>) = 0 <0.000027>
+50495 08:17:33.237472 read(3</etc/nanorc>, "", 4096) = 0 <0.000037>
+50495 08:17:33.237556 close(3</etc/nanorc>) = 0 <0.000036>
+50495 08:17:33.237628 geteuid()         = 1000 <0.000030>
+50495 08:17:33.237697 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/home/ubuntu/.nanorc", R_OK) = -1 ENOENT (No such file or directory) <0.000043>
+50495 08:17:33.237778 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/home/ubuntu/.config/nano/nanorc", R_OK) = -1 ENOENT (No such file or directory) <0.000050>
+50495 08:17:33.237868 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/home/ubuntu/.nano/", 0xffffeb0d71d0, 0) = -1 ENOENT (No such file or directory) <0.000029>
+50495 08:17:33.237938 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/home/ubuntu/.local/share/nano/", {st_mode=S_IFDIR|0700, st_size=4096, ...}, 0) = 0 <0.000051>
+50495 08:17:33.238030 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/home/ubuntu/.local/share/nano/search_history", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000269>
+50495 08:17:33.238372 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig -icanon -echo ...}) = 0 <0.000031>
+50495 08:17:33.238438 ioctl(1</dev/pts/1<char 136:1>>, SNDCTL_TMR_STOP or TCSETSW, {B38400 opost -isig -icanon -echo ...}) = 0 <0.000033>
+50495 08:17:33.238512 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost -isig -icanon -echo ...}) = 0 <0.000033>
+50495 08:17:33.238595 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost -isig -icanon -echo ...}) = 0 <0.000033>
+50495 08:17:33.238666 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost -isig -icanon -echo ...}) = 0 <0.000031>
+50495 08:17:33.238742 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000027>
+50495 08:17:33.238806 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000039>
+50495 08:17:33.238881 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000033>
+50495 08:17:33.238951 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000028>
+50495 08:17:33.239021 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000027>
+50495 08:17:33.239088 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000031>
+50495 08:17:33.239160 newfstatat(1</dev/pts/1<char 136:1>>, "", {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0x1), ...}, AT_EMPTY_PATH) = 0 <0.000029>
+50495 08:17:33.239221 write(1</dev/pts/1<char 136:1>>, "\33[?2004h", 8) = 8 <0.000066>
+50495 08:17:33.239385 brk(0xaaab0d6e9000) = 0xaaab0d6e9000 <0.000056>
+50495 08:17:33.239542 write(1</dev/pts/1<char 136:1>>, "\33[?1049h\33[22;0;0t\33[1;30r\33(B\33[m\33["..., 54) = 54 <0.000074>
+50495 08:17:33.239674 write(1</dev/pts/1<char 136:1>>, "\33[?1h\33=", 7) = 7 <0.000063>
+50495 08:17:33.239783 write(1</dev/pts/1<char 136:1>>, "\33[?25l", 6) = 6 <0.000046>
+50495 08:17:33.239897 rt_sigaction(SIGINT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000038>
+50495 08:17:33.239974 rt_sigaction(SIGQUIT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.240038 rt_sigaction(SIGHUP, {sa_handler=0xaaaacf9c9054, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.240100 rt_sigaction(SIGTERM, {sa_handler=0xaaaacf9c9054, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000029>
+50495 08:17:33.240173 rt_sigaction(SIGWINCH, {sa_handler=0xaaaacf9c5174, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.240237 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000031>
+50495 08:17:33.240337 rt_sigaction(SIGCONT, {sa_handler=0xaaaacf9c7390, sa_mask=~[RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.240400 rt_sigaction(SIGSEGV, {sa_handler=0xaaaacf9c9074, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESETHAND|0xffffffff00000000}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.240463 rt_sigaction(SIGABRT, {sa_handler=0xaaaacf9c9074, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESETHAND|0xffffffff00000000}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.240536 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000031>
+50495 08:17:33.240611 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", {st_mode=S_IFDIR|0775, st_size=4096, ...}, 0) = 0 <0.000029>
+50495 08:17:33.240677 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", X_OK) = 0 <0.000030>
+50495 08:17:33.240743 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", W_OK) = 0 <0.000030>
+50495 08:17:33.240813 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp", 0xffffeb0d6ec8, 0) = -1 ENOENT (No such file or directory) <0.000031>
+50495 08:17:33.240881 getpid()          = 50495 <0.000027>
+50495 08:17:33.240940 geteuid()         = 1000 <0.000027>
+50495 08:17:33.241009 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3<UNIX-STREAM:[424989]> <0.000034>
+50495 08:17:33.244638 connect(3<UNIX-STREAM:[424989]>, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory) <0.000050>
+50495 08:17:33.244766 close(3<UNIX-STREAM:[424989]>) = 0 <0.000042>
+50495 08:17:33.244862 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3<UNIX-STREAM:[424497]> <0.000034>
+50495 08:17:33.245004 connect(3<UNIX-STREAM:[424497]>, {sa_family=AF_UNIX, sun_path="/var/run/nscd/socket"}, 110) = -1 ENOENT (No such file or directory) <0.000043>
+50495 08:17:33.245111 close(3<UNIX-STREAM:[424497]>) = 0 <0.000052>
+50495 08:17:33.245239 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=582, ...}, 0) = 0 <0.000035>
+50495 08:17:33.245325 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0 <0.000040>
+50495 08:17:33.245411 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3</etc/nsswitch.conf> <0.000054>
+50495 08:17:33.245523 newfstatat(3</etc/nsswitch.conf>, "", {st_mode=S_IFREG|0644, st_size=582, ...}, AT_EMPTY_PATH) = 0 <0.000038>
+50495 08:17:33.245616 read(3</etc/nsswitch.conf>, "# /etc/nsswitch.conf\n#\n# Example"..., 4096) = 582 <0.000031>
+50495 08:17:33.245702 read(3</etc/nsswitch.conf>, "", 4096) = 0 <0.000037>
+50495 08:17:33.245798 newfstatat(3</etc/nsswitch.conf>, "", {st_mode=S_IFREG|0644, st_size=582, ...}, AT_EMPTY_PATH) = 0 <0.000030>
+50495 08:17:33.245894 close(3</etc/nsswitch.conf>) = 0 <0.000038>
+50495 08:17:33.245985 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 3</etc/passwd> <0.000042>
+50495 08:17:33.246112 newfstatat(3</etc/passwd>, "", {st_mode=S_IFREG|0644, st_size=2839, ...}, AT_EMPTY_PATH) = 0 <0.000050>
+50495 08:17:33.246286 lseek(3</etc/passwd>, 0, SEEK_SET) = 0 <0.000046>
+50495 08:17:33.246379 read(3</etc/passwd>, "root:x:0:0:root:/root:/bin/bash\n"..., 4096) = 2839 <0.000055>
+50495 08:17:33.246503 close(3</etc/passwd>) = 0 <0.000044>
+50495 08:17:33.246616 uname({sysname="Linux", nodename="ubuntu", ...}) = 0 <0.000041>
+50495 08:17:33.246723 unlinkat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp", 0) = -1 ENOENT (No such file or directory) <0.000059>
+50495 08:17:33.246857 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp", O_WRONLY|O_CREAT|O_EXCL, 0666) = 3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp> <0.000091>
+50495 08:17:33.246986 fcntl(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>, F_GETFL) = 0x20001 (flags O_WRONLY|O_LARGEFILE) <0.000004>
+50495 08:17:33.247009 newfstatat(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>, "", {st_mode=S_IFREG|0664, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000003>
+50495 08:17:33.247030 write(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>, "b0nano 6.2\0\0\0\0\0\0\0\0\0\0\0\0\0\0?\305\0\0ubun"..., 1024) = 1024 <0.000008>
+50495 08:17:33.247053 close(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>) = 0 <0.000003>
+50495 08:17:33.247068 getcwd("/tmp/os-labs-lab1-20261105/src", 4097) = 31 <0.000003>
+50495 08:17:33.247082 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000004>
+50495 08:17:33.247101 chdir("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/") = 0 <0.000003>
+50495 08:17:33.247123 getcwd("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", 4097) = 66 <0.000002>
+50495 08:17:33.247135 chdir("/tmp/os-labs-lab1-20261105/src/") = 0 <0.000002>
+50495 08:17:33.247147 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000003>
+50495 08:17:33.247163 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000003>
+50495 08:17:33.247178 rt_sigprocmask(SIG_BLOCK, [WINCH], NULL, 8) = 0 <0.000002>
+50495 08:17:33.247190 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247206 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247218 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247232 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247244 rt_sigaction(SIGINT, {sa_handler=0xaaaacf9c5164, sa_mask=[], sa_flags=0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, 8) = 0 <0.000003>
+50495 08:17:33.247258 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", O_RDONLY) = 3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt> <0.000005>
+50495 08:17:33.247280 rt_sigaction(SIGINT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000002>
+50495 08:17:33.247292 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.247309 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247324 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247338 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.247356 rt_sigprocmask(SIG_UNBLOCK, [WINCH], NULL, 8) = 0 <0.000003>
+50495 08:17:33.247369 fcntl(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, F_GETFL) = 0x20000 (flags O_RDONLY|O_LARGEFILE) <0.000003>
+50495 08:17:33.247387 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale/C.UTF-8/LC_MESSAGES/nano.mo", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000004>
+50495 08:17:33.247404 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale/C.utf8/LC_MESSAGES/nano.mo", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000004>
+50495 08:17:33.247420 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale/C/LC_MESSAGES/nano.mo", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000003>
+50495 08:17:33.247435 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale-langpack/C.UTF-8/LC_MESSAGES/nano.mo", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000004>
+50495 08:17:33.247448 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale-langpack/C.utf8/LC_MESSAGES/nano.mo", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000003>
+50495 08:17:33.247462 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/locale-langpack/C/LC_MESSAGES/nano.mo", O_RDONLY) = -1 ENOENT (No such file or directory) <0.000003>
+50495 08:17:33.247580 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000004>
+50495 08:17:33.247637 write(1</dev/pts/1<char 136:1>>, "\33[39;49m\33(B\33[m\33[H\33[2J\33[28;54H", 29) = 29 <0.000008>
+50495 08:17:33.247668 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m[ Reading... ]", 23) = 23 <0.000003>
+50495 08:17:33.247686 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000004>
+50495 08:17:33.247704 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000002>
+50495 08:17:33.247717 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.247733 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247745 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.247760 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.247774 rt_sigaction(SIGINT, {sa_handler=0xaaaacf9c5164, sa_mask=[], sa_flags=0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, 8) = 0 <0.000002>
+50495 08:17:33.247803 rt_sigprocmask(SIG_BLOCK, [WINCH], NULL, 8) = 0 <0.000001>
+50495 08:17:33.247814 newfstatat(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, "", {st_mode=S_IFREG|0664, st_size=30, ...}, AT_EMPTY_PATH) = 0 <0.000002>
+50495 08:17:33.247830 read(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, "\320\230\321\201\321\205\320\276\320\264\320\275\320\260\321\217 \321\201\321\202\321\200\320\276\320\272\320\260\n", 4096) = 30 <0.000003>
+50495 08:17:33.247846 read(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, "", 4096) = 0 <0.000003>
+50495 08:17:33.247863 rt_sigprocmask(SIG_UNBLOCK, [WINCH], NULL, 8) = 0 <0.000003>
+50495 08:17:33.247877 close(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>) = 0 <0.000002>
+50495 08:17:33.247888 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", W_OK) = 0 <0.000004>
+50495 08:17:33.247909 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000001>
+50495 08:17:33.247920 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000004>
+50495 08:17:33.247997 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000003>
+50495 08:17:33.248014 write(1</dev/pts/1<char 136:1>>, "\33[28;53H", 8) = 8 <0.000004>
+50495 08:17:33.248034 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m[ Read 1 line ]", 24) = 24 <0.000004>
+50495 08:17:33.248051 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000004>
+50495 08:17:33.248068 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000003>
+50495 08:17:33.248085 rt_sigaction(SIGINT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000002>
+50495 08:17:33.248097 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.248112 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000002>
+50495 08:17:33.248127 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.248144 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000003>
+50495 08:17:33.248161 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000004>
+50495 08:17:33.248180 getcwd("/tmp/os-labs-lab1-20261105/src", 4097) = 31 <0.000003>
+50495 08:17:33.248191 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000003>
+50495 08:17:33.248207 chdir("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/") = 0 <0.000002>
+50495 08:17:33.248217 getcwd("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", 4097) = 66 <0.000003>
+50495 08:17:33.248229 chdir("/tmp/os-labs-lab1-20261105/src/") = 0 <0.000003>
+50495 08:17:33.248283 brk(0xaaab0d70a000) = 0xaaab0d70a000 <0.000004>
+50495 08:17:33.248344 faccessat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/default.nanorc", R_OK) = 0 <0.000005>
+50495 08:17:33.248361 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/default.nanorc", {st_mode=S_IFREG|0644, st_size=773, ...}, 0) = 0 <0.000004>
+50495 08:17:33.248378 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/usr/share/nano/default.nanorc", O_RDONLY) = 3</usr/share/nano/default.nanorc> <0.000004>
+50495 08:17:33.248398 newfstatat(3</usr/share/nano/default.nanorc>, "", {st_mode=S_IFREG|0644, st_size=773, ...}, AT_EMPTY_PATH) = 0 <0.000003>
+50495 08:17:33.248414 read(3</usr/share/nano/default.nanorc>, "## This is an example of a defau"..., 4096) = 773 <0.000003>
+50495 08:17:33.248443 brk(0xaaab0d72b000) = 0xaaab0d72b000 <0.000002>
+50495 08:17:33.248506 read(3</usr/share/nano/default.nanorc>, "", 4096) = 0 <0.000003>
+50495 08:17:33.248520 close(3</usr/share/nano/default.nanorc>) = 0 <0.000001>
+50495 08:17:33.248537 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000002>
+50495 08:17:33.248549 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000003>
+50495 08:17:33.248568 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000003>
+50495 08:17:33.248588 write(1</dev/pts/1<char 136:1>>, "\33[H", 3) = 3 <0.000003>
+50495 08:17:33.248606 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m  GNU nano 6.2         "..., 137) = 137 <0.000005>
+50495 08:17:33.248625 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000004>
+50495 08:17:33.248641 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000003>
+50495 08:17:33.248663 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000002>
+50495 08:17:33.248676 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000002>
+50495 08:17:33.248690 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000002>
+50495 08:17:33.248704 write(1</dev/pts/1<char 136:1>>, "\r\33[29d", 6) = 6 <0.000005>
+50495 08:17:33.248722 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^G\33(B\33[m Help\33[29;16H", 30) = 30 <0.000004>
+50495 08:17:33.248739 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^O\33(B\33[m Write Out   \33("..., 89) = 89 <0.000004>
+50495 08:17:33.248758 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^T\33(B\33[m Execute     \33("..., 89) = 89 <0.000002>
+50495 08:17:33.248775 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-A\33(B\33[m Set Mark\r\33[30"..., 33) = 33 <0.000003>
+50495 08:17:33.248790 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^X\33(B\33[m Exit\33[30;16H", 30) = 30 <0.000004>
+50495 08:17:33.248810 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^R\33(B\33[m Read File   \33("..., 88) = 88 <0.000003>
+50495 08:17:33.248829 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^J\33(B\33[m Justify     \33("..., 89) = 89 <0.000005>
+50495 08:17:33.248847 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-6\33(B\33[m Copy", 23) = 23 <0.000004>
+50495 08:17:33.248864 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000002>
+50495 08:17:33.249433 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000064>
+50495 08:17:33.249559 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000083>
+50495 08:17:33.249753 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000030>
+50495 08:17:33.249892 write(1</dev/pts/1<char 136:1>>, "\r\33[2d", 5) = 5 <0.000083>
+50495 08:17:33.250055 write(1</dev/pts/1<char 136:1>>, "\320\230\321\201\321\205\320\276\320\264\320\275\320\260\321\217 \321\201\321\202\321\200\320\276\320\272\320\260\r", 30) = 30 <0.000078>
+50495 08:17:33.250208 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000054>
+50495 08:17:33.250347 write(1</dev/pts/1<char 136:1>>, "\33[?12l\33[?25h", 12) = 12 <0.000070>
+50495 08:17:33.250477 read(0</dev/pts/1<char 136:1>>, "\5", 1) = 1 <0.000064>
+50495 08:17:33.250609 write(1</dev/pts/1<char 136:1>>, "\33[?25l", 6) = 6 <0.000059>
+50495 08:17:33.250736 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000079>
+50495 08:17:33.250866 read(0</dev/pts/1<char 136:1>>, "\r", 1) = 1 <0.000044>
+50495 08:17:33.250975 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000069>
+50495 08:17:33.251101 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000052>
+50495 08:17:33.251232 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000046>
+50495 08:17:33.251354 read(0</dev/pts/1<char 136:1>>, "\237", 1) = 1 <0.000053>
+50495 08:17:33.251476 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000072>
+50495 08:17:33.251642 read(0</dev/pts/1<char 136:1>>, "\321", 1) = 1 <0.000036>
+50495 08:17:33.251727 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000036>
+50495 08:17:33.251805 read(0</dev/pts/1<char 136:1>>, "\200", 1) = 1 <0.000035>
+50495 08:17:33.251885 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000034>
+50495 08:17:33.251960 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000029>
+50495 08:17:33.252029 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.252093 read(0</dev/pts/1<char 136:1>>, "\276", 1) = 1 <0.000027>
+50495 08:17:33.252157 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.252223 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000027>
+50495 08:17:33.252285 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.252349 read(0</dev/pts/1<char 136:1>>, "\262", 1) = 1 <0.000027>
+50495 08:17:33.252412 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.252476 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000027>
+50495 08:17:33.252539 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.252602 read(0</dev/pts/1<char 136:1>>, "\265", 1) = 1 <0.000035>
+50495 08:17:33.252675 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+50495 08:17:33.252744 read(0</dev/pts/1<char 136:1>>, "\321", 1) = 1 <0.000027>
+50495 08:17:33.252807 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000028>
+50495 08:17:33.252879 read(0</dev/pts/1<char 136:1>>, "\200", 1) = 1 <0.000029>
+50495 08:17:33.252947 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.253013 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000031>
+50495 08:17:33.253081 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.253146 read(0</dev/pts/1<char 136:1>>, "\272", 1) = 1 <0.000027>
+50495 08:17:33.253215 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000036>
+50495 08:17:33.253298 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000029>
+50495 08:17:33.253365 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.253438 read(0</dev/pts/1<char 136:1>>, "\260", 1) = 1 <0.000043>
+50495 08:17:33.253531 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000035>
+50495 08:17:33.253605 read(0</dev/pts/1<char 136:1>>, " ", 1) = 1 <0.000030>
+50495 08:17:33.253666 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000036>
+50495 08:17:33.253737 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000028>
+50495 08:17:33.253803 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+50495 08:17:33.253870 read(0</dev/pts/1<char 136:1>>, "\267", 1) = 1 <0.000032>
+50495 08:17:33.253936 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.254002 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000033>
+50495 08:17:33.254076 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000028>
+50495 08:17:33.254141 read(0</dev/pts/1<char 136:1>>, "\260", 1) = 1 <0.000030>
+50495 08:17:33.254202 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000031>
+50495 08:17:33.254272 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000030>
+50495 08:17:33.254340 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000026>
+50495 08:17:33.254402 read(0</dev/pts/1<char 136:1>>, "\277", 1) = 1 <0.000030>
+50495 08:17:33.254468 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000026>
+50495 08:17:33.254528 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000031>
+50495 08:17:33.254593 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+50495 08:17:33.254656 read(0</dev/pts/1<char 136:1>>, "\270", 1) = 1 <0.000027>
+50495 08:17:33.254718 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.254782 read(0</dev/pts/1<char 136:1>>, "\321", 1) = 1 <0.000029>
+50495 08:17:33.254847 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000031>
+50495 08:17:33.254927 read(0</dev/pts/1<char 136:1>>, "\201", 1) = 1 <0.000030>
+50495 08:17:33.254996 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+50495 08:17:33.255062 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000027>
+50495 08:17:33.255126 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000030>
+50495 08:17:33.255197 read(0</dev/pts/1<char 136:1>>, "\270", 1) = 1 <0.000035>
+50495 08:17:33.255264 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000036>
+50495 08:17:33.255340 read(0</dev/pts/1<char 136:1>>, " ", 1) = 1 <0.000026>
+50495 08:17:33.255401 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000032>
+50495 08:17:33.255465 read(0</dev/pts/1<char 136:1>>, "\321", 1) = 1 <0.000042>
+50495 08:17:33.255545 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000035>
+50495 08:17:33.255621 read(0</dev/pts/1<char 136:1>>, "\207", 1) = 1 <0.000034>
+50495 08:17:33.255697 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000034>
+50495 08:17:33.255778 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000028>
+50495 08:17:33.255845 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.255908 read(0</dev/pts/1<char 136:1>>, "\265", 1) = 1 <0.000028>
+50495 08:17:33.255973 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000041>
+50495 08:17:33.256066 read(0</dev/pts/1<char 136:1>>, "\321", 1) = 1 <0.000027>
+50495 08:17:33.256133 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.256203 read(0</dev/pts/1<char 136:1>>, "\200", 1) = 1 <0.000034>
+50495 08:17:33.256276 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+50495 08:17:33.256346 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000072>
+50495 08:17:33.256459 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000029>
+50495 08:17:33.256526 read(0</dev/pts/1<char 136:1>>, "\265", 1) = 1 <0.000029>
+50495 08:17:33.256601 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000035>
+50495 08:17:33.256677 read(0</dev/pts/1<char 136:1>>, "\320", 1) = 1 <0.000028>
+50495 08:17:33.256741 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.256804 read(0</dev/pts/1<char 136:1>>, "\267", 1) = 1 <0.000027>
+50495 08:17:33.256866 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.256930 read(0</dev/pts/1<char 136:1>>, " ", 1) = 1 <0.000029>
+50495 08:17:33.256994 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.257057 read(0</dev/pts/1<char 136:1>>, "n", 1) = 1 <0.000027>
+50495 08:17:33.257119 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.257182 read(0</dev/pts/1<char 136:1>>, "a", 1) = 1 <0.000027>
+50495 08:17:33.257243 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000027>
+50495 08:17:33.257306 read(0</dev/pts/1<char 136:1>>, "n", 1) = 1 <0.000035>
+50495 08:17:33.257386 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000030>
+50495 08:17:33.257456 read(0</dev/pts/1<char 136:1>>, "o", 1) = 1 <0.000040>
+50495 08:17:33.257533 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000037>
+50495 08:17:33.257609 read(0</dev/pts/1<char 136:1>>, "\17", 1) = 1 <0.000031>
+50495 08:17:33.257678 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000030>
+50495 08:17:33.257759 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000027>
+50495 08:17:33.257821 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000027>
+50495 08:17:33.257888 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000037>
+50495 08:17:33.257964 write(1</dev/pts/1<char 136:1>>, "\33[1;103H", 8) = 8 <0.000069>
+50495 08:17:33.258089 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m*\33[119G", 16) = 16 <0.000061>
+50495 08:17:33.258201 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000066>
+50495 08:17:33.258331 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000033>
+50495 08:17:33.258411 getpid()          = 50495 <0.000043>
+50495 08:17:33.258500 geteuid()         = 1000 <0.000040>
+50495 08:17:33.258579 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=582, ...}, 0) = 0 <0.000051>
+50495 08:17:33.258685 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 3</etc/passwd> <0.000041>
+50495 08:17:33.258797 newfstatat(3</etc/passwd>, "", {st_mode=S_IFREG|0644, st_size=2839, ...}, AT_EMPTY_PATH) = 0 <0.000041>
+50495 08:17:33.258899 lseek(3</etc/passwd>, 0, SEEK_SET) = 0 <0.000049>
+50495 08:17:33.259011 read(3</etc/passwd>, "root:x:0:0:root:/root:/bin/bash\n"..., 4096) = 2839 <0.000044>
+50495 08:17:33.259106 close(3</etc/passwd>) = 0 <0.000043>
+50495 08:17:33.259205 uname({sysname="Linux", nodename="ubuntu", ...}) = 0 <0.000044>
+50495 08:17:33.259314 unlinkat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp", 0) = 0 <0.000074>
+50495 08:17:33.259460 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp", O_WRONLY|O_CREAT|O_EXCL, 0666) = 3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp> <0.000081>
+50495 08:17:33.259602 fcntl(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>, F_GETFL) = 0x20001 (flags O_WRONLY|O_LARGEFILE) <0.000033>
+50495 08:17:33.259681 newfstatat(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>, "", {st_mode=S_IFREG|0664, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000035>
+50495 08:17:33.259760 write(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>, "b0nano 6.2\0\0\0\0\0\0\0\0\0\0\0\0\0\0?\305\0\0ubun"..., 1024) = 1024 <0.000038>
+50495 08:17:33.259839 close(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp>) = 0 <0.000027>
+50495 08:17:33.259935 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000036>
+50495 08:17:33.260018 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000034>
+50495 08:17:33.260094 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000034>
+50495 08:17:33.260170 write(1</dev/pts/1<char 136:1>>, "\r\33[28d", 6) = 6 <0.000063>
+50495 08:17:33.260285 write(1</dev/pts/1<char 136:1>>, "\33[K\33[29;16H", 11) = 11 <0.000042>
+50495 08:17:33.260387 write(1</dev/pts/1<char 136:1>>, "\33[15X\33[29;31H", 13) = 13 <0.000069>
+50495 08:17:33.260514 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-D\33(B\33[m DOS Format   "..., 44) = 44 <0.000063>
+50495 08:17:33.260645 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-A\33(B\33[m Append\33[16X\33["..., 38) = 38 <0.000062>
+50495 08:17:33.260749 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mB\33(B\33[m Backup File\33[K\33"..., 38) = 38 <0.000059>
+50495 08:17:33.260868 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mC\33(B\33[m Cancel\33[16G", 28) = 28 <0.000059>
+50495 08:17:33.260967 write(1</dev/pts/1<char 136:1>>, "\33[15X\33[30;31H", 13) = 13 <0.000062>
+50495 08:17:33.261088 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-M\33(B\33[m Mac Format   "..., 43) = 43 <0.000045>
+50495 08:17:33.261211 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-P\33(B\33[m Prepend\33[19X\33"..., 39) = 39 <0.000044>
+50495 08:17:33.261319 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^T\33(B\33[m Browse\33[K", 27) = 27 <0.000049>
+50495 08:17:33.261430 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000040>
+50495 08:17:33.261524 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000038>
+50495 08:17:33.261600 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000036>
+50495 08:17:33.261681 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000026>
+50495 08:17:33.261749 write(1</dev/pts/1<char 136:1>>, "\r\33[28d", 6) = 6 <0.000066>
+50495 08:17:33.261867 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mFile Name to Write: /tm"..., 137) = 137 <0.000071>
+50495 08:17:33.262009 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000052>
+50495 08:17:33.262123 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000041>
+50495 08:17:33.262221 write(1</dev/pts/1<char 136:1>>, "\33[?12l\33[?25h", 12) = 12 <0.000042>
+50495 08:17:33.262359 read(0</dev/pts/1<char 136:1>>, "\r", 1) = 1 <0.000051>
+50495 08:17:33.262459 write(1</dev/pts/1<char 136:1>>, "\33[?25l", 6) = 6 <0.000053>
+50495 08:17:33.262557 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000050>
+50495 08:17:33.262676 getcwd("/tmp/os-labs-lab1-20261105/src", 4097) = 31 <0.000055>
+50495 08:17:33.262788 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000044>
+50495 08:17:33.262881 chdir("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/") = 0 <0.000052>
+50495 08:17:33.262985 getcwd("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", 4097) = 66 <0.000044>
+50495 08:17:33.263069 chdir("/tmp/os-labs-lab1-20261105/src/") = 0 <0.000042>
+50495 08:17:33.263190 getcwd("/tmp/os-labs-lab1-20261105/src", 4097) = 31 <0.000045>
+50495 08:17:33.263297 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000044>
+50495 08:17:33.263399 chdir("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/") = 0 <0.000045>
+50495 08:17:33.263572 getcwd("/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx", 4097) = 66 <0.000039>
+50495 08:17:33.263654 chdir("/tmp/os-labs-lab1-20261105/src/") = 0 <0.000037>
+50495 08:17:33.263731 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000034>
+50495 08:17:33.263814 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=30, ...}, 0) = 0 <0.000036>
+50495 08:17:33.263895 rt_sigprocmask(SIG_BLOCK, [WINCH], NULL, 8) = 0 <0.000029>
+50495 08:17:33.263978 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000034>
+50495 08:17:33.264056 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000032>
+50495 08:17:33.264133 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000034>
+50495 08:17:33.264210 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000029>
+50495 08:17:33.264280 rt_sigaction(SIGINT, {sa_handler=0xaaaacf9c5164, sa_mask=[], sa_flags=0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, 8) = 0 <0.000027>
+50495 08:17:33.264344 openat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", O_WRONLY|O_CREAT|O_TRUNC, 0666) = 3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt> <0.000038>
+50495 08:17:33.264422 rt_sigaction(SIGINT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=0}, NULL, 8) = 0 <0.000027>
+50495 08:17:33.264483 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000028>
+50495 08:17:33.264547 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost isig -icanon -echo ...}) = 0 <0.000027>
+50495 08:17:33.264608 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000027>
+50495 08:17:33.264671 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000027>
+50495 08:17:33.264732 rt_sigprocmask(SIG_UNBLOCK, [WINCH], NULL, 8) = 0 <0.000027>
+50495 08:17:33.264793 fcntl(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, F_GETFL) = 0x20001 (flags O_WRONLY|O_LARGEFILE) <0.000027>
+50495 08:17:33.264859 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000030>
+50495 08:17:33.264929 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000030>
+50495 08:17:33.264999 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000031>
+50495 08:17:33.265071 write(1</dev/pts/1<char 136:1>>, "\33[28;53H", 8) = 8 <0.000060>
+50495 08:17:33.265187 write(1</dev/pts/1<char 136:1>>, "\33[1K ", 5) = 5 <0.000060>
+50495 08:17:33.265302 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m[ Writing... ]\33(B\33[m\33[K", 32) = 32 <0.000058>
+50495 08:17:33.265418 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000032>
+50495 08:17:33.265499 newfstatat(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, "", {st_mode=S_IFREG|0664, st_size=0, ...}, AT_EMPTY_PATH) = 0 <0.000036>
+50495 08:17:33.265569 write(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>, "\320\230\321\201\321\205\320\276\320\264\320\275\320\260\321\217 \321\201\321\202\321\200\320\276\320\272\320\260\n\320\237"..., 76) = 76 <0.000036>
+50495 08:17:33.265644 fsync(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>) = 0 <0.001184>
+50495 08:17:33.266875 close(3</tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt>) = 0 <0.000044>
+50495 08:17:33.266964 newfstatat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/example.txt", {st_mode=S_IFREG|0664, st_size=76, ...}, 0) = 0 <0.000038>
+50495 08:17:33.267055 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000041>
+50495 08:17:33.267139 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000041>
+50495 08:17:33.267243 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000063>
+50495 08:17:33.267351 write(1</dev/pts/1<char 136:1>>, "\33[1;103H", 8) = 8 <0.000071>
+50495 08:17:33.267472 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m \33[119G", 16) = 16 <0.000128>
+50495 08:17:33.267656 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000071>
+50495 08:17:33.267780 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000033>
+50495 08:17:33.267860 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000029>
+50495 08:17:33.267927 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000029>
+50495 08:17:33.267997 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000033>
+50495 08:17:33.268069 write(1</dev/pts/1<char 136:1>>, "\33[28;52H", 8) = 8 <0.000057>
+50495 08:17:33.268178 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m[ Wrote 2 line", 23) = 23 <0.000078>
+50495 08:17:33.268315 write(1</dev/pts/1<char 136:1>>, "s ]", 3) = 3 <0.000069>
+50495 08:17:33.268445 write(1</dev/pts/1<char 136:1>>, "\33(B\33[m", 6) = 6 <0.000055>
+50495 08:17:33.268541 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000035>
+50495 08:17:33.268623 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000029>
+50495 08:17:33.268689 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=0, revents=POLLIN}], left {tv_sec=0, tv_nsec=0}) <0.000035>
+50495 08:17:33.268767 write(1</dev/pts/1<char 136:1>>, "\33[29;16H", 8) = 8 <0.000065>
+50495 08:17:33.268882 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^O\33(B\33[m Write Out   \33("..., 89) = 89 <0.000079>
+50495 08:17:33.269010 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^T\33(B\33[m Execute     \33("..., 61) = 61 <0.000060>
+50495 08:17:33.269128 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mU\33(B\33[m Undo       \33(B\33"..., 62) = 62 <0.000047>
+50495 08:17:33.269252 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mX\33(B\33[m Exit  \33[16G", 28) = 28 <0.000061>
+50495 08:17:33.269377 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^R\33(B\33[m Read File   \33("..., 88) = 88 <0.000056>
+50495 08:17:33.269500 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7m^J\33(B\33[m Justify     \33("..., 90) = 90 <0.000041>
+50495 08:17:33.269618 write(1</dev/pts/1<char 136:1>>, "\33(B\33[0;7mM-6\33(B\33[m Copy", 23) = 23 <0.000056>
+50495 08:17:33.269715 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000061>
+50495 08:17:33.269831 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000034>
+50495 08:17:33.269920 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000064>
+50495 08:17:33.270038 write(1</dev/pts/1<char 136:1>>, "\33[?12l\33[?25h", 12) = 12 <0.000044>
+50495 08:17:33.270151 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000043>
+50495 08:17:33.270257 write(1</dev/pts/1<char 136:1>>, "\r\33[3d", 5) = 5 <0.000070>
+50495 08:17:33.270399 write(1</dev/pts/1<char 136:1>>, "\320\237\321\200\320\276\320\262\320\265\321\200\320\272\320\260 \320\267\320\260\320\277\320\270\321\201\320\270 \321\207"..., 45) = 45 <0.000046>
+50495 08:17:33.270525 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000040>
+50495 08:17:33.270622 read(0</dev/pts/1<char 136:1>>, "\30", 1) = 1 <0.000041>
+50495 08:17:33.270719 write(1</dev/pts/1<char 136:1>>, "\33[?25l", 6) = 6 <0.000043>
+50495 08:17:33.270843 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000045>
+50495 08:17:33.270944 unlinkat(AT_FDCWD</tmp/os-labs-lab1-20261105/src>, "/tmp/os-labs-lab1-20261105/src/build/nano-20261105T081733Z-chv9Tx/.example.txt.swp", 0) = 0 <0.000068>
+50495 08:17:33.271070 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTART}, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, 8) = 0 <0.000041>
+50495 08:17:33.271159 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000050>
+50495 08:17:33.271277 write(1</dev/pts/1<char 136:1>>, "\r\33[28d", 6) = 6 <0.000050>
+50495 08:17:33.271380 ppoll([{fd=0</dev/pts/1<char 136:1>>, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout) <0.000033>
+50495 08:17:33.271452 write(1</dev/pts/1<char 136:1>>, "\33[J\33[30d", 8) = 8 <0.000119>
+50495 08:17:33.271627 rt_sigaction(SIGTSTP, {sa_handler=0xaaaacf9c7270, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=0}, NULL, 8) = 0 <0.000036>
+50495 08:17:33.271707 write(1</dev/pts/1<char 136:1>>, "\33[?12l\33[?25h", 12) = 12 <0.000068>
+50495 08:17:33.271827 write(1</dev/pts/1<char 136:1>>, "\33[30;1H\33[?1049l\33[23;0;0t\r\33[?1l\33>", 32) = 32 <0.000058>
+50495 08:17:33.271936 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 -opost -isig -icanon -echo ...}) = 0 <0.000030>
+50495 08:17:33.272004 ioctl(1</dev/pts/1<char 136:1>>, SNDCTL_TMR_STOP or TCSETSW, {B38400 opost isig icanon echo ...}) = 0 <0.000029>
+50495 08:17:33.272072 ioctl(1</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000027>
+50495 08:17:33.272136 write(1</dev/pts/1<char 136:1>>, "\33[?2004l", 8) = 8 <0.000066>
+50495 08:17:33.272247 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000032>
+50495 08:17:33.272317 ioctl(0</dev/pts/1<char 136:1>>, SNDCTL_TMR_START or TCSETS, {B38400 opost isig icanon echo ...}) = 0 <0.000033>
+50495 08:17:33.272408 ioctl(0</dev/pts/1<char 136:1>>, TCGETS, {B38400 opost isig icanon echo ...}) = 0 <0.000033>
+50495 08:17:33.272484 exit_group(0)     = ?
+50495 08:17:33.272627 +++ exited with 0 +++

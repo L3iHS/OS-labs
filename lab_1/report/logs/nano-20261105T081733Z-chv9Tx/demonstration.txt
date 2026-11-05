@@ -1,0 +1,9 @@
+Команда: make profile
+Рабочий каталог: /tmp/os-labs-lab1-20261105/src
+nano PID=50495
+Отправлено в терминал: Ctrl+E, Enter, текст, Ctrl+O, Enter, Ctrl+X
+Сообщение nano: Wrote 2 lines
+Код завершения: 0
+Содержимое example.txt:
+Исходная строка
+Проверка записи через nano
