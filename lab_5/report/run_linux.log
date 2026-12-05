@@ -1,0 +1,29 @@
+linked
+> 1 0 1 0.3
+0.336381495
+> 2 10
+2.59374237
+> 1 0 0 1
+0
+> 1 0 1 0
+Error: expected 1 A B e with A <= B and e > 0
+> 2 0
+Error: expected 2 x with a positive integer x
+> 1 0 1 1e-30
+Error: integration cannot be represented with these arguments
+dynamic
+> 1 0 1 0.3
+0.336381495
+> 2 10
+2.59374237
+> 0
+Library 2
+> 1 0 1 0.3
+0.456787735
+> 2 10
+2.71828175
+> 0
+Library 1
+> 2 10
+2.59374237
+Switch with missing library 2 preserved library 1.

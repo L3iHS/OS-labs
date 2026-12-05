@@ -1,0 +1,17 @@
+# linked, фрагмент strace
+execve("./linked", ["./linked"], 0xffffd8efa7f0 /* 4 vars */) = 0
+openat(AT_FDCWD, "/work/lab_5/src/build/libcontracts_1.so", O_RDONLY|O_CLOEXEC) = 3
+mmap(0xffffba7c0000, 131120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffba7c0000
+close(3)                                = 0
+
+# dynamic, фрагмент strace
+execve("./dynamic", ["./dynamic"], 0xfffffc1aef40 /* 4 vars */) = 0
+openat(AT_FDCWD, "./libcontracts_1.so", O_RDONLY|O_CLOEXEC) = 3
+mmap(0xffffa4de0000, 131120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffa4de0000
+close(3)                                = 0
+openat(AT_FDCWD, "./libcontracts_2.so", O_RDONLY|O_CLOEXEC) = 3
+mmap(0xffffa4d00000, 131112, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffa4d00000
+close(3)                                = 0
+openat(AT_FDCWD, "./libcontracts_1.so", O_RDONLY|O_CLOEXEC) = 3
+mmap(0xffffa4de0000, 131120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xffffa4de0000
+close(3)                                = 0
