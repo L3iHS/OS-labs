@@ -1,0 +1,40 @@
+# Фрагмент strace -f, управляющий процесс PID 1433
+1433  execve("/work/lab_6_8/src/build/controller", ["/work/lab_6_8/src/build/controll"..., "/work/lab_6_8/src/build/worker"], 0x13c42940 /* 4 vars */ <unfinished ...>
+1437  execve("/work/lab_6_8/src/build/worker", ["/work/lab_6_8/src/build/worker", "/tmp/mai-os-6ARtSP", "1", "1433"], 0xfffffd394170 /* 4 vars */ <unfinished ...>
+1440  execve("/work/lab_6_8/src/build/worker", ["/work/lab_6_8/src/build/worker", "/tmp/mai-os-6ARtSP", "2", "1433"], 0xfffffd394170 /* 4 vars */ <unfinished ...>
+1443  execve("/work/lab_6_8/src/build/worker", ["/work/lab_6_8/src/build/worker", "/tmp/mai-os-6ARtSP", "3", "1433"], 0xfffffd394170 /* 4 vars */ <unfinished ...>
+1446  execve("/work/lab_6_8/src/build/worker", ["/work/lab_6_8/src/build/worker", "/tmp/mai-os-6ARtSP", "4", "1433"], 0xfffffd394170 /* 4 vars */ <unfinished ...>
+1449  execve("/work/lab_6_8/src/build/worker", ["/work/lab_6_8/src/build/worker", "/tmp/mai-os-6ARtSP", "5", "1433"], 0xfffffd394170 /* 4 vars */ <unfinished ...>
+1423  kill(1440, SIGSTOP <unfinished ...>
+1423  kill(1440, SIGCONT)               = 0
+1423  kill(1440, SIGKILL <unfinished ...>
+1440  +++ killed by SIGKILL +++
+1433  wait4(1440, NULL, WNOHANG, NULL)  = 1440
+1452  execve("/work/lab_6_8/src/build/worker", ["/work/lab_6_8/src/build/worker", "/tmp/mai-os-6ARtSP", "6", "1433"], 0xfffffd394170 /* 4 vars */ <unfinished ...>
+1433  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP", AT_REMOVEDIR) = 0
+
+# Примеры открытия и закрытия UNIX-сокетов
+1433  bind(9, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/0"}, 22) = 0
+1437  bind(9, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/1"}, 22) = 0
+1440  bind(9, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/2"}, 22) = 0
+1443  bind(9, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/3"}, 22) = 0
+1446  bind(9, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/4"}, 22) = 0
+1436  connect(11, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/1"}, 22 <unfinished ...>
+1436  connect(11, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/1"}, 22) = 0
+1439  connect(12, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/0"}, 22 <unfinished ...>
+1439  connect(14, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/2"}, 22) = -1 ENOENT (No such file or directory)
+1439  connect(14, {sa_family=AF_UNIX, sun_path="/tmp/mai-os-6ARtSP/2"}, 22) = 0
+1433  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP/0", 0) = -1 ENOENT (No such file or directory)
+1437  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP/1", 0) = -1 ENOENT (No such file or directory)
+1440  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP/2", 0) = -1 ENOENT (No such file or directory)
+1443  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP/3", 0) = -1 ENOENT (No such file or directory)
+1446  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP/4", 0) = -1 ENOENT (No such file or directory)
+1433  wait4(1449, NULL, WNOHANG, NULL)  = 1449
+1433  wait4(1440, NULL, WNOHANG, NULL)  = 1440
+1433  wait4(1446, NULL, WNOHANG, NULL)  = 1446
+1433  wait4(1437, NULL, WNOHANG, NULL)  = 1437
+1433  wait4(1443, NULL, WNOHANG, NULL)  = 1443
+
+# Очистка каталога и сокета процесса, завершённого SIGKILL
+1433  unlinkat(AT_FDCWD, "/tmp/mai-os-6ARtSP", AT_REMOVEDIR) = 0
+1433  unlinkat(3, "2", 0)               = 0

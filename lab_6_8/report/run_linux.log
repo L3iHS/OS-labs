@@ -1,0 +1,75 @@
+controller PID=1382
+> create 10 -1
+Ok: 1386
+> create 20 10
+Ok: 1389
+> create 30 20
+Ok: 1392
+> create 40
+Ok: 1395
+> create 10
+Error: Already exists
+> create 99 999
+Error: Parent not found
+> remove 999
+Error: Not found
+> ping 999
+Error: Not found
+> exec 999 A
+Error:999: Not found
+> exec 30 Key
+Ok:30: 'Key' not found
+> exec 30 Key +2147483647
+Ok:30
+> exec 40 Key
+Ok:40: 'Key' not found
+> exec 40 Key -2147483648
+Ok:40
+> exec 40 Key
+Ok:40: -2147483648
+> exec 30 Bad-key
+Error:30: Expected name [integer] with an alphanumeric name
+> create 25 20
+Ok: 1398
+> exec 30 Key
+Ok:30: 2147483647
+> remove 25
+Ok
+> exec 30 Key
+Ok:30: 2147483647
+$ kill -STOP 1389
+> exec 30 Delayed 123
+> exec 40 Key
+Ok:40: -2147483648
+Error:30: Node is unavailable
+$ kill -CONT 1389
+> exec 30 Delayed
+Ok:30: 'Delayed' not found
+$ kill -9 1389
+> ping 20
+Ok: 0
+> ping 30
+Ok: 0
+> ping 10
+Ok: 1
+> ping 40
+Ok: 1
+> create 50 20
+Error: Parent is unavailable
+> remove 20
+Error: Node is unavailable
+> exec 30 Key
+Error:30: Node is unavailable
+> exec 10 Alive 7
+Ok:10
+> exec 10 Alive
+Ok:10: 7
+> remove 40
+Ok
+> create 40
+Ok: 1401
+> exec 40 Key
+Ok:40: 'Key' not found
+Ok:40
+Ok:40: 2147483647
+EOF: child processes reaped and IPC directory removed.

@@ -1,4 +1,4 @@
-LABS := lab_1 lab_2 lab_3 lab_4 lab_5
+LABS := lab_1 lab_2 lab_3 lab_4 lab_5 lab_6_8
 
 .PHONY: all clean $(LABS)
 
